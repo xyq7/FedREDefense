@@ -1,0 +1,17 @@
+{
+  "dacc": 0.93,
+  "drecall": 1,
+  "dfpr": 0.09722222222222222,
+  "dfnr": 0,
+  "_runtime": 19490,
+  "_timestamp": 1696093978,
+  "_step": 1499,
+  "overall_dacc": 0.87034,
+  "overall_dfpr": 0.18008333333333335,
+  "overall_dfnr": 0,
+  "air": 0,
+  "server_test_accuracy_a_0.1": 0.7995,
+  "_wandb": {
+    "runtime": 19492
+  }
+}

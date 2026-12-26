@@ -1,19 +1,6 @@
 # FedREDefense
 The official code for ICML 2024 "[FedREDefense: Defending against Model Poisoning Attacks for Federated Learning using Model Update Reconstruction Error](https://proceedings.mlr.press/v235/xie24c.html)"
 
-## $\color{red}{\text{Erratum: Table 8}}$
-
-We identified a type error in the **FashionMNIST / Min-Max / FLTrust** row of Table 8. The corrected results, obtained from a new 500-round run with seed 4, are provided below.
-
-| Metric | Originally reported | Corrected result (new run) |
-|---|---:|---:|
-| ADACC (%) | 87.03 | 66.43 |
-| AFPR (%) | 18.01 | 20.80 |
-| AFNR (%) | 67.40 | 66.40 |
-| AAR (rounds) | 337.00 | 332.00 |
-
-We apologize for the error and any confusion it may have caused.
-
 ![avatar](FedREDefense.png)
 ## Overview
 Federated Learning (FL) faces threats from model poisoning attacks. 
@@ -32,6 +19,17 @@ Evaluate FedREDefense on three datasets:
 
 > bash ./scripts/FashionMNIST/ours.sh
 
+## Errata
+
+During a post-publication review of our experimental records, we identified the following errors in the paper. After locating and verifying the original training logs and metric summaries, we made the following corrections.
+
+- **Figure 5(f).** Under the Scaling attack, FLAME's test accuracies at 10%, 50%, and 100% client participation were **56.96%, 57.23%, and 56.92%**, respectively.
+- **Table 8.** For FLTrust against Min-Max on FashionMNIST, the original run yielded **66.91% ADACC** and **19.75% AFPR**.
+- **Tables 5 and 6.** On FashionMNIST, CIFAR-10, and CINIC-10, the model used **three convolutional layers** with 128 output channels each and **average pooling**. The tables incorrectly described two convolutional layers with max pooling.
+
+We apologize for these errors and any confusion they may have caused.
+
+[Training logs and metric summaries](logs/)
 
 ## Acknowledgement
 We would like to give credit to the following repositories for their code and resources that we used in our project:
