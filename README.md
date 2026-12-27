@@ -1,19 +1,6 @@
 # FedREDefense
 The official code for ICML 2024 "[FedREDefense: Defending against Model Poisoning Attacks for Federated Learning using Model Update Reconstruction Error](https://proceedings.mlr.press/v235/xie24c.html)"
 
-## $\color{red}{\text{Erratum: Table 8}}$
-
-We identified a type error in the **FashionMNIST / Min-Max / FLTrust** row of Table 8. The corrected results, obtained from a new 500-round run with seed 4, are provided below.
-
-| Metric | Originally reported | Corrected result (new run) |
-|---|---:|---:|
-| ADACC (%) | 87.03 | 66.43 |
-| AFPR (%) | 18.01 | 20.80 |
-| AFNR (%) | 67.40 | 66.40 |
-| AAR (rounds) | 337.00 | 332.00 |
-
-We apologize for the error and any confusion it may have caused.
-
 ![avatar](FedREDefense.png)
 ## Overview
 Federated Learning (FL) faces threats from model poisoning attacks. 
@@ -32,6 +19,18 @@ Evaluate FedREDefense on three datasets:
 
 > bash ./scripts/FashionMNIST/ours.sh
 
+## Errata
+
+During a post-publication review of our experimental records, we identified the following errors in the paper. After locating and verifying the original W&B records, we made the following corrections.
+
+- **Table 1.** For FLDetector against Fang on CIFAR-10, the AAR should read **60 rounds instead of 0** under the same nominal detection window used for Scaling. The [original W&B logs](https://github.com/xyq7/FedREDefense/blob/main/logs/pqayixk7/output.log#L996-L1007) show that all malicious clients were excluded starting in round 60, as in the [Scaling run](https://github.com/xyq7/FedREDefense/blob/main/logs/4jpyb0go/output.log#L1027-L1039).
+- **Figure 5(f).** We located [the original W&B runs](https://forge.coreweave.com/wandb/yueqix/931_cifar100.280.110.1/runs/noegb1e1) for FLAME under the Scaling attack at 10%, 50%, and 100% client participation. The test accuracies were **56.96%, 57.23%, and 56.92%** instead of **59.97%, 56.77%, and 48.01%**, respectively. The published figure repeated the FLDetector values from Figure 4(f).
+- **Table 8.** For FLTrust on FashionMNIST, the [original Min-Max run](https://forge.coreweave.com/wandb/yueqix/929_fmnist0.280.111/runs/3jouerpv) yielded **66.91% ADACC instead of 87.03%** and **19.75% AFPR instead of 18.01%**. The published values came from the [MPAF run](https://forge.coreweave.com/wandb/yueqix/929_fmnist0.280.111/runs/3j0xebhe).
+- **Tables 5 and 6.** We verified that the model used **three convolutional layers** with 128 output channels each and **average pooling**, as implemented in the [released code](codes/models.py#L342-L415). Tables 5 and 6 incorrectly describe two convolutional layers with max pooling.
+
+We apologize for these errors and any confusion they may have caused.
+
+[Original W&B runs, training logs and metric summaries](logs/)
 
 ## Acknowledgement
 We would like to give credit to the following repositories for their code and resources that we used in our project:

@@ -1,0 +1,1946 @@
+{'random_seed': 4, 'dataset': 'cifar10', 'models': {'ConvNet': 100}, 'attack_rate': 0.28, 'attack_method': 'Scaling', 'participation_rate': 0.1, 'alpha': 0.1, 'communication_rounds': 500, 'local_epochs': 1, 'batch_size': 32, 'local_optimizer': ['SGD', {'lr': 0.001}], 'aggregation_mode': 'flame', 'pretrained': None, 'save_model': None, 'log_frequency': 50, 'log_path': 'new_noniid/', 'finished': False, 'log_id': 2817354}
+num classes 10, dsa mode True
+dataset : cifar10
+Files already downloaded and verified
+Files already downloaded and verified
+Data split:
+ - Client 0: [442   0   0   0   1   0   0   0   0  55]               -> sum=498
+ - Client 1: [300   0   4   0   0 195   0   0   0   0]               -> sum=499
+ - Client 2: [ 11 488   0   0   0   0   0   0   0   0]               -> sum=499
+ - Client 3: [  0 275  36   2   0 185   1   0   0   0]               -> sum=499
+ - Client 4: [ 76   4 354   0   0  67   0   0   0   0]               -> sum=501
+ - Client 5: [ 39 274   2   0   0  75   0   4 106   0]               -> sum=500
+ - Client 6: [  0   3   0   0   2  82   0   3 409   0]               -> sum=499
+ - Client 7: [  0 235   6   0  41   6   0   0 212   1]               -> sum=501
+ - Client 8: [  0 366   0   0  26  98   0   9   0   0]               -> sum=499
+ - Client 9: [  0   1 467   0   1   2   0   0  30   0]               -> sum=501
+.  .  .  .  .  .  .  .  .  .
+.  .  .  .  .  .  .  .  .  .
+.  .  .  .  .  .  .  .  .  .
+ - Client 91: [  2  41   0 114   6 250  12   0   0  76]               -> sum=501
+ - Client 92: [153 291   0   0   0  53   0   0   0   4]               -> sum=501
+ - Client 93: [233   0  31  76   0   0   0  47   0 110]               -> sum=497
+ - Client 94: [  0   0   0  19   0  19 410  52   0   0]               -> sum=500
+ - Client 95: [  0   0   0   0 205   1   8 286   0   0]               -> sum=500
+ - Client 96: [  0   0  25  35   0 148   3 289   0   0]               -> sum=500
+ - Client 97: [184  19   0   0   0   0 142 129  14  13]               -> sum=501
+ - Client 98: [  0   3   0   5   0   0   0  21 469   0]               -> sum=498
+ - Client 99: [  1   5   3 250   9   1 215   1   1  21]               -> sum=507
+ - Total:     [5000 5000 5000 5000 5000 5000 5000 5000 5000 5000]
+dataset server cifar10
+num feat 2048
+num feat 2048
+dataset client cifar10
+num feat 2048
+dataset client cifar10
+num feat 2048
+dataset client cifar10
+num feat 2048
+dataset client cifar10
+num feat 2048
+dataset client cifar10
+num feat 2048
+dataset client cifar10
+num feat 2048
+dataset client cifar10
+num feat 2048
+dataset client cifar10
+num feat 2048
+dataset client cifar10
+num feat 2048
+dataset client cifar10
+num feat 2048
+dataset client cifar10
+num feat 2048
+dataset client cifar10
+num feat 2048
+dataset client cifar10
+num feat 2048
+dataset client cifar10
+num feat 2048
+dataset client cifar10
+num feat 2048
+dataset client cifar10
+num feat 2048
+dataset client cifar10
+num feat 2048
+dataset client cifar10
+num feat 2048
+dataset client cifar10
+num feat 2048
+dataset client cifar10
+num feat 2048
+dataset client cifar10
+num feat 2048
+dataset client cifar10
+num feat 2048
+dataset client cifar10
+num feat 2048
+dataset client cifar10
+num feat 2048
+dataset client cifar10
+num feat 2048
+dataset client cifar10
+num feat 2048
+dataset client cifar10
+num feat 2048
+dataset client cifar10
+num feat 2048
+dataset client cifar10
+num feat 2048
+dataset client cifar10
+num feat 2048
+dataset client cifar10
+num feat 2048
+dataset client cifar10
+num feat 2048
+dataset client cifar10
+num feat 2048
+dataset client cifar10
+num feat 2048
+dataset client cifar10
+num feat 2048
+dataset client cifar10
+num feat 2048
+dataset client cifar10
+num feat 2048
+dataset client cifar10
+num feat 2048
+dataset client cifar10
+num feat 2048
+dataset client cifar10
+num feat 2048
+dataset client cifar10
+num feat 2048
+dataset client cifar10
+num feat 2048
+dataset client cifar10
+num feat 2048
+dataset client cifar10
+num feat 2048
+dataset client cifar10
+num feat 2048
+dataset client cifar10
+num feat 2048
+dataset client cifar10
+num feat 2048
+dataset client cifar10
+num feat 2048
+dataset client cifar10
+num feat 2048
+dataset client cifar10
+num feat 2048
+dataset client cifar10
+num feat 2048
+dataset client cifar10
+num feat 2048
+dataset client cifar10
+num feat 2048
+dataset client cifar10
+num feat 2048
+dataset client cifar10
+num feat 2048
+dataset client cifar10
+num feat 2048
+dataset client cifar10
+num feat 2048
+dataset client cifar10
+num feat 2048
+dataset client cifar10
+num feat 2048
+dataset client cifar10
+num feat 2048
+dataset client cifar10
+num feat 2048
+dataset client cifar10
+num feat 2048
+dataset client cifar10
+num feat 2048
+dataset client cifar10
+num feat 2048
+dataset client cifar10
+num feat 2048
+dataset client cifar10
+num feat 2048
+dataset client cifar10
+num feat 2048
+dataset client cifar10
+num feat 2048
+dataset client cifar10
+num feat 2048
+dataset client cifar10
+num feat 2048
+dataset client cifar10
+num feat 2048
+dataset client cifar10
+num feat 2048
+72
+dataset client cifar10
+num feat 2048
+73
+dataset client cifar10
+num feat 2048
+74
+dataset client cifar10
+num feat 2048
+75
+dataset client cifar10
+num feat 2048
+76
+dataset client cifar10
+num feat 2048
+77
+dataset client cifar10
+num feat 2048
+78
+dataset client cifar10
+num feat 2048
+79
+dataset client cifar10
+num feat 2048
+80
+dataset client cifar10
+num feat 2048
+81
+dataset client cifar10
+num feat 2048
+82
+dataset client cifar10
+num feat 2048
+83
+dataset client cifar10
+num feat 2048
+84
+dataset client cifar10
+num feat 2048
+85
+dataset client cifar10
+num feat 2048
+86
+dataset client cifar10
+num feat 2048
+87
+dataset client cifar10
+num feat 2048
+88
+dataset client cifar10
+num feat 2048
+89
+dataset client cifar10
+num feat 2048
+90
+dataset client cifar10
+num feat 2048
+91
+dataset client cifar10
+num feat 2048
+92
+dataset client cifar10
+num feat 2048
+93
+dataset client cifar10
+num feat 2048
+94
+dataset client cifar10
+num feat 2048
+95
+dataset client cifar10
+num feat 2048
+96
+dataset client cifar10
+num feat 2048
+97
+dataset client cifar10
+num feat 2048
+98
+dataset client cifar10
+num feat 2048
+99
+dataset client cifar10
+num feat 2048
+ConvNet(
+  (features): Sequential(
+    (0): Conv2d(3, 128, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+    (1): GroupNorm(128, 128, eps=1e-05, affine=True)
+    (2): ReLU(inplace=True)
+    (3): AvgPool2d(kernel_size=2, stride=2, padding=0)
+    (4): Conv2d(128, 128, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+    (5): GroupNorm(128, 128, eps=1e-05, affine=True)
+    (6): ReLU(inplace=True)
+    (7): AvgPool2d(kernel_size=2, stride=2, padding=0)
+    (8): Conv2d(128, 128, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+    (9): GroupNorm(128, 128, eps=1e-05, affine=True)
+    (10): ReLU(inplace=True)
+    (11): AvgPool2d(kernel_size=2, stride=2, padding=0)
+  )
+  (classifier): Linear(in_features=2048, out_features=10, bias=True)
+)
+Model:
+ - features.0.weight              [128, 3, 3, 3] Requires Grad: True
+ - features.0.bias                [128] Requires Grad: True
+ - features.1.weight              [128] Requires Grad: True
+ - features.1.bias                [128] Requires Grad: True
+ - features.4.weight              [128, 128, 3, 3] Requires Grad: True
+ - features.4.bias                [128] Requires Grad: True
+ - features.5.weight              [128] Requires Grad: True
+ - features.5.bias                [128] Requires Grad: True
+ - features.8.weight              [128, 128, 3, 3] Requires Grad: True
+ - features.8.bias                [128] Requires Grad: True
+ - features.9.weight              [128] Requires Grad: True
+ - features.9.bias                [128] Requires Grad: True
+ - classifier.weight              [10, 2048] Requires Grad: True
+ - classifier.bias                [10] Requires Grad: True
+Total number of Parameters:  320010
+Start Distributed Training..
+{'prep_time': 12.362044095993042}
+{'server_val_test_accuracy': 0.1042}
+model key ConvNet
+{'participating_clients': array([46, 23, 48, 29, 56, 76, 82, 18, 83, 49])}
+[0 1 2 3 4 7]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'communication_round': 1, 'epochs': 1}
+{'lr': 0.001}
+{'server_val_test_accuracy': 0.1115}
+{'server_att_accuracy_a_0.1': 0.00011111111111111112}
+{'epoch_time': 13.485186576843262}
+Saved results to  results/264/logfilesxp_2817354.npz
+Remaining Time (approx.): 02:01:31 [0.20%]
+{'participating_clients': array([53, 37, 99,  7, 46, 72, 12, 24, 76,  0])}
+[0 1 3 4 6 7 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([34, 45, 20, 35, 93, 98, 94, 72, 78, 80])}
+[0 1 2 3 4 7 9]
+acc 0.7000; recall 0.5000; fpr 0.0000; fnr 0.5000;
+{'participating_clients': array([73, 64, 85, 88, 77, 11, 14, 55, 38, 51])}
+[1 5 6 7 8 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([12,  3, 32, 34, 55, 21, 36, 50, 38, 73])}
+[0 1 2 3 4 5 6 7 8]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([77, 28,  5, 81, 69, 39, 67, 12, 22, 57])}
+[1 2 4 5 6 7 8 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([27, 19,  2, 28, 35,  9, 97, 18, 55, 32])}
+[0 2 3 4 7 8]
+acc 0.7000; recall 1.0000; fpr 0.3333; fnr 0.0000;
+{'participating_clients': array([ 4, 76, 51, 75, 31, 79, 86, 21, 87, 39])}
+[0 2 4 6 7 9]
+acc 0.9000; recall 0.8000; fpr 0.0000; fnr 0.2000;
+{'participating_clients': array([81, 54, 51, 43, 21, 13, 76, 16, 25, 93])}
+[1 3 4 5 7 8]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([41, 17, 46, 21, 10,  2, 42, 94, 82, 91])}
+[0 1 2 3 4 5 6]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([86, 53, 28, 40, 17, 26, 37, 57, 69,  5])}
+[1 2 3 4 5 7 9]
+acc 0.8000; recall 1.0000; fpr 0.2222; fnr 0.0000;
+{'participating_clients': array([14, 62, 46, 26, 19,  4, 51, 34, 60, 67])}
+[0 2 3 5 8 9]
+acc 0.6000; recall nan; fpr 0.4000; fnr nan;
+{'participating_clients': array([80, 91, 99, 34, 14, 97, 56, 84, 15, 41])}
+run_agrs.py:51: RuntimeWarning: invalid value encountered in long_scalars
+  recall = np.sum(label_pred[real_label==1]==1)/nobyz
+run_agrs.py:53: RuntimeWarning: invalid value encountered in long_scalars
+  fnr = np.sum(label_pred[real_label==1]==0)/nobyz
+[1 3 4 6 8 9]
+acc 0.9000; recall 0.8000; fpr 0.0000; fnr 0.2000;
+{'participating_clients': array([98, 23, 22, 44, 24, 36, 52, 35,  1, 81])}
+[2 3 4 6 7 8]
+acc 0.8000; recall 1.0000; fpr 0.2500; fnr 0.0000;
+{'participating_clients': array([ 5, 57, 41, 19, 53,  2, 25, 44, 65, 32])}
+run_agrs.py:51: RuntimeWarning: invalid value encountered in long_scalars
+  recall = np.sum(label_pred[real_label==1]==1)/nobyz
+run_agrs.py:53: RuntimeWarning: invalid value encountered in long_scalars
+  fnr = np.sum(label_pred[real_label==1]==0)/nobyz
+[2 3 4 6 7 8 9]
+acc 0.7000; recall nan; fpr 0.3000; fnr nan;
+{'participating_clients': array([ 0, 38, 36, 43,  5, 46,  3, 47, 18, 35])}
+[1 2 4 5 6 7 8]
+acc 0.7000; recall nan; fpr 0.3000; fnr nan;
+{'participating_clients': array([90, 86, 79, 96, 41, 30, 14, 18, 24, 44])}
+run_agrs.py:51: RuntimeWarning: invalid value encountered in long_scalars
+  recall = np.sum(label_pred[real_label==1]==1)/nobyz
+run_agrs.py:53: RuntimeWarning: invalid value encountered in long_scalars
+  fnr = np.sum(label_pred[real_label==1]==0)/nobyz
+[4 5 6 7 8 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([33, 22, 71, 65, 57, 79, 92, 93, 49, 35])}
+[0 1 2 4 8 9]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([29, 11, 51,  1, 37, 69, 36, 75, 35, 16])}
+[0 1 2 3 4 5 8 9]
+acc 0.9000; recall 1.0000; fpr 0.1111; fnr 0.0000;
+{'participating_clients': array([35, 55, 39, 21, 15, 30, 61, 64, 34, 53])}
+[1 2 3 4 5 8 9]
+acc 0.7000; recall nan; fpr 0.3000; fnr nan;
+{'participating_clients': array([13, 85, 58, 86, 18, 55, 46, 96, 64, 20])}
+run_agrs.py:51: RuntimeWarning: invalid value encountered in long_scalars
+  recall = np.sum(label_pred[real_label==1]==1)/nobyz
+run_agrs.py:53: RuntimeWarning: invalid value encountered in long_scalars
+  fnr = np.sum(label_pred[real_label==1]==0)/nobyz
+[0 2 4 5 6 8 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([ 1,  3, 18,  9, 13, 61, 98, 91, 62, 77])}
+[0 1 2 4 5 8]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([91, 16, 78, 15, 42, 47, 40, 32, 80, 45])}
+[1 4 5 6 7 9]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([15, 32,  9, 13, 71, 80, 95, 96,  6,  3])}
+[0 1 2 3 8 9]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([29, 14, 25, 43, 31, 50, 75,  2, 21, 28])}
+[0 1 2 3 4 5 8]
+acc 0.8000; recall 1.0000; fpr 0.2222; fnr 0.0000;
+{'participating_clients': array([46, 77,  5,  1, 36, 76, 60, 45, 78, 66])}
+[0 2 4 6 7 9]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([65, 88, 62, 61, 37, 20, 12, 97,  7, 68])}
+[0 2 3 4 5 6 8]
+acc 0.9000; recall 1.0000; fpr 0.1250; fnr 0.0000;
+{'participating_clients': array([99,  8, 78, 39, 67, 19, 91, 29, 22, 50])}
+[1 3 4 5 7 8 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([32, 98, 62, 73,  2, 96, 91, 35, 15, 53])}
+[0 2 4 7 8 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([96, 65, 28, 24, 95, 35,  8, 38, 44, 23])}
+[2 3 5 6 7 9]
+acc 0.8000; recall 1.0000; fpr 0.2500; fnr 0.0000;
+{'participating_clients': array([60,  6, 47, 64, 67, 49, 46, 29, 31, 77])}
+[0 1 2 3 5 6 7 8]
+acc 0.9000; recall 1.0000; fpr 0.1111; fnr 0.0000;
+{'participating_clients': array([68, 71, 28, 25,  0, 86, 45,  8, 23,  4])}
+[2 4 6 7 8 9]
+acc 0.7000; recall 1.0000; fpr 0.3333; fnr 0.0000;
+{'participating_clients': array([79, 84, 67, 39, 78, 88, 30, 23,  5, 46])}
+[2 3 6 7 8 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([66, 56, 45, 76, 94, 86, 78,  1,  3, 83])}
+[0 1 2 3 7 8]
+acc 0.9000; recall 0.8000; fpr 0.0000; fnr 0.2000;
+{'participating_clients': array([27, 44, 81, 53, 24, 38, 48, 18, 16,  7])}
+[1 3 4 5 7 9]
+acc 0.7000; recall 1.0000; fpr 0.3333; fnr 0.0000;
+{'participating_clients': array([27, 32, 81, 29, 50, 76, 41,  4, 48, 66])}
+[0 1 3 4 6 7 8 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([86, 27, 64, 17, 12, 77,  2, 15, 10,  6])}
+[1 2 4 6 7 8 9]
+acc 0.9000; recall 1.0000; fpr 0.1250; fnr 0.0000;
+{'participating_clients': array([81, 96, 21, 74, 47, 90, 50, 36, 31, 53])}
+[2 4 6 7 8 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([41, 11, 72, 85, 91,  0, 53, 15, 74,  3])}
+[0 1 5 6 7 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([19, 63, 41, 71, 20, 66, 82, 16,  4, 23])}
+[0 1 2 5 8 9]
+acc 0.7000; recall 1.0000; fpr 0.3333; fnr 0.0000;
+{'participating_clients': array([50, 24, 41, 44, 64, 37, 75, 79, 18, 14])}
+[0 1 2 3 4 8 9]
+acc 0.9000; recall 1.0000; fpr 0.1250; fnr 0.0000;
+{'participating_clients': array([86,  6, 50, 46,  8, 96, 25, 67, 34, 56])}
+[1 2 3 4 8 9]
+acc 0.8000; recall 1.0000; fpr 0.2500; fnr 0.0000;
+{'participating_clients': array([77,  2, 49, 21, 95, 78, 43, 12, 74, 72])}
+[1 2 3 6 7 9]
+acc 0.9000; recall 0.8000; fpr 0.0000; fnr 0.2000;
+{'participating_clients': array([71, 10, 69, 21, 56, 33, 85, 28, 23,  6])}
+[1 3 4 7 8 9]
+acc 0.7000; recall 1.0000; fpr 0.3333; fnr 0.0000;
+{'participating_clients': array([42, 14, 54, 51, 91, 88, 67,  2, 56, 93])}
+[1 2 3 6 7 8]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([54, 53, 40, 25, 73, 20, 95, 97, 43, 81])}
+[0 1 2 3 5 8]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([83, 72, 45, 63, 85, 84, 70, 53, 60, 44])}
+[2 3 6 7 8 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([17, 64, 61, 72, 76, 44, 69, 53, 88, 96])}
+[0 1 2 5 6 7]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([82, 19, 76, 40, 69, 18, 34, 67, 56, 50])}
+[1 3 5 7 8 9]
+acc 0.8000; recall 1.0000; fpr 0.2500; fnr 0.0000;
+{'participating_clients': array([79, 80, 78, 23, 36, 29, 75, 81, 53, 66])}
+[3 4 5 6 8 9]
+acc 0.9000; recall 0.8000; fpr 0.0000; fnr 0.2000;
+{'communication_round': 50, 'epochs': 50}
+{'lr': 0.001}
+{'server_val_test_accuracy': 0.1939}
+{'server_att_accuracy_a_0.1': 0.004555555555555556}
+{'epoch_time': 8.850392723083496}
+Saved results to  results/264/logfilesxp_2817354.npz
+Remaining Time (approx.): 01:06:33 [10.00%]
+{'participating_clients': array([19, 70,  4, 65, 86, 79, 90, 38, 71, 14])}
+[0 1 2 3 7 8 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([70, 14, 41, 90, 75, 68, 59, 25, 28, 58])}
+[0 1 2 5 6 7 9]
+acc 0.9000; recall 1.0000; fpr 0.1250; fnr 0.0000;
+{'participating_clients': array([19, 48, 93, 45, 21, 33,  5, 16, 51,  6])}
+[0 1 3 4 5 6 7 9]
+acc 0.9000; recall 1.0000; fpr 0.1111; fnr 0.0000;
+{'participating_clients': array([47, 74,  7, 12, 39, 99, 48, 29, 66, 57])}
+[0 2 6 7 8 9]
+acc 0.8000; recall 1.0000; fpr 0.2500; fnr 0.0000;
+{'participating_clients': array([20, 76, 90, 87, 58, 11, 84, 16, 88,  0])}
+[0 1 2 4 5 7 9]
+acc 0.8000; recall 0.6000; fpr 0.0000; fnr 0.4000;
+{'participating_clients': array([97, 20, 32, 85, 17, 41, 34, 16, 90, 52])}
+[1 2 4 5 6 7 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([52, 98, 28, 63,  7,  5, 17, 57, 76, 41])}
+[0 2 3 4 5 6 7]
+acc 0.9000; recall 1.0000; fpr 0.1250; fnr 0.0000;
+{'participating_clients': array([36, 58,  7, 54, 84, 31, 52, 61, 23, 20])}
+[0 2 5 6 7 8 9]
+acc 0.8000; recall 1.0000; fpr 0.2222; fnr 0.0000;
+{'participating_clients': array([96, 45, 14,  4, 77, 42, 60, 84, 44, 71])}
+[1 2 3 5 6 8 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([91, 15,  6, 80, 87, 85, 56, 12, 16, 86])}
+[1 2 6 7 8 9]
+acc 0.9000; recall 0.8000; fpr 0.0000; fnr 0.2000;
+{'participating_clients': array([59, 16, 10, 68,  8,  4, 12, 86, 55, 30])}
+[0 1 4 5 8 9]
+acc 0.7000; recall 1.0000; fpr 0.3333; fnr 0.0000;
+{'participating_clients': array([80, 26, 51, 91, 37, 82,  2, 63, 22, 16])}
+[1 4 6 7 8 9]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([ 6, 28, 78, 31, 47, 17, 85, 95, 44, 99])}
+[0 1 3 4 5 8]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([78, 28, 94, 56, 36, 97, 96, 80,  6, 30])}
+[0 1 2 3 4 5 6 7 8 9]
+acc 0.5000; recall 0.0000; fpr 0.0000; fnr 1.0000;
+{'participating_clients': array([99, 88, 23, 31, 46,  5, 45, 13, 58, 68])}
+[2 3 4 5 7 8]
+acc 0.8000; recall 1.0000; fpr 0.2500; fnr 0.0000;
+{'participating_clients': array([41, 19, 48, 75, 26, 89, 59, 56, 38, 58])}
+[0 1 2 4 7 9]
+acc 0.8000; recall 1.0000; fpr 0.2500; fnr 0.0000;
+{'participating_clients': array([19, 43, 34, 68, 11, 87, 41, 46, 75, 55])}
+[0 1 3 4 6 7]
+acc 0.8000; recall 1.0000; fpr 0.2500; fnr 0.0000;
+{'participating_clients': array([20, 72,  0, 35, 21, 80, 10, 43, 91,  7])}
+[0 2 3 4 6 7 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([44,  8, 37, 74, 71,  4, 35, 47, 82,  1])}
+[0 1 2 5 6 7 9]
+acc 0.9000; recall 1.0000; fpr 0.1250; fnr 0.0000;
+{'participating_clients': array([15, 49, 28, 50, 62, 70, 13, 11, 25, 87])}
+[0 1 2 3 4 6 7 8]
+acc 0.9000; recall 1.0000; fpr 0.1111; fnr 0.0000;
+{'participating_clients': array([53, 60, 30, 15, 42, 89, 39, 40, 37, 43])}
+[0 1 2 6 7 9]
+acc 0.7000; recall 1.0000; fpr 0.3333; fnr 0.0000;
+{'participating_clients': array([55, 68, 71,  8, 77, 65, 26, 84, 33, 41])}
+[0 1 2 3 5 8]
+acc 0.8000; recall 1.0000; fpr 0.2500; fnr 0.0000;
+{'participating_clients': array([67, 61, 41, 82, 85, 92, 27, 10, 49, 47])}
+[0 1 2 6 7 8 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([32, 62, 34, 79, 10, 49,  9, 61, 20, 72])}
+[1 2 4 5 7 8]
+acc 0.8000; recall 1.0000; fpr 0.2500; fnr 0.0000;
+{'participating_clients': array([54, 97, 31, 15, 74, 58, 37, 90, 86, 80])}
+[0 1 2 3 5 6 7 8]
+acc 0.7000; recall 0.4000; fpr 0.0000; fnr 0.6000;
+{'participating_clients': array([51, 10, 32, 45,  3, 30, 66, 72, 88, 65])}
+[0 1 3 4 5 6 9]
+acc 0.9000; recall 1.0000; fpr 0.1250; fnr 0.0000;
+{'participating_clients': array([68, 80, 74, 14, 75, 19,  1, 32, 63, 71])}
+[0 5 6 7 8 9]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([90, 86, 87, 91, 74, 33, 35, 22, 23, 57])}
+[1 5 6 7 8 9]
+acc 0.9000; recall 0.8000; fpr 0.0000; fnr 0.2000;
+{'participating_clients': array([24, 59, 78,  8, 77, 10, 85, 23, 51, 50])}
+[0 1 3 5 7 8 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([87, 85, 66,  3, 14, 76, 57, 98,  7, 61])}
+[2 3 4 6 8 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([14, 62, 86, 22, 23, 56, 43,  7, 69, 53])}
+[0 3 4 5 7 9]
+acc 0.7000; recall 1.0000; fpr 0.3333; fnr 0.0000;
+{'participating_clients': array([ 3, 38, 15, 90, 22, 31, 16, 14, 24, 80])}
+[0 1 2 4 5 6 7 8]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([11, 69, 39, 87, 40, 86, 37, 83, 50, 61])}
+[0 2 4 6 8 9]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([59, 79, 50,  2,  0, 73, 16, 32, 17, 96])}
+[2 3 4 6 7 8]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([49,  0, 75, 82, 54, 40, 24, 21, 71,  1])}
+[0 1 4 5 6 7 9]
+acc 0.9000; recall 1.0000; fpr 0.1250; fnr 0.0000;
+{'participating_clients': array([22, 53, 15, 23, 42, 10, 36, 16, 49, 73])}
+[0 1 3 4 6 7]
+acc 0.7000; recall 1.0000; fpr 0.3333; fnr 0.0000;
+{'participating_clients': array([26, 56, 48,  3, 92, 25, 21,  9, 35, 33])}
+[1 2 5 6 8 9]
+acc 0.7000; recall 1.0000; fpr 0.3333; fnr 0.0000;
+{'participating_clients': array([64, 32, 44, 88, 83, 74, 59, 20, 89,  4])}
+[0 1 2 6 7 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([ 0, 40, 96,  7, 27, 88,  6, 53, 62, 93])}
+[0 1 3 4 6 7 8]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([ 5, 78, 22, 25, 61, 60, 55, 46, 92, 73])}
+[0 2 3 4 5 6 7]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([59, 10, 20, 21, 29,  5, 12, 37,  2, 62])}
+run_agrs.py:51: RuntimeWarning: invalid value encountered in long_scalars
+  recall = np.sum(label_pred[real_label==1]==1)/nobyz
+run_agrs.py:53: RuntimeWarning: invalid value encountered in long_scalars
+  fnr = np.sum(label_pred[real_label==1]==0)/nobyz
+[0 3 5 7 8 9]
+acc 0.6000; recall nan; fpr 0.4000; fnr nan;
+{'participating_clients': array([64,  2, 80, 17,  3, 40, 69, 38, 70, 82])}
+[0 1 3 4 5 6 7 8]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([67,  6, 79, 13, 77, 58, 51, 54, 48, 76])}
+[0 1 3 5 6 8]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([49, 26, 12,  9, 60, 31, 21, 89, 46, 85])}
+[1 3 4 5 6 8]
+acc 0.8000; recall 1.0000; fpr 0.2500; fnr 0.0000;
+{'participating_clients': array([50, 65, 22, 36, 67, 81, 28,  3, 90, 17])}
+[0 2 3 4 7 9]
+acc 0.8000; recall 1.0000; fpr 0.2500; fnr 0.0000;
+{'participating_clients': array([57, 51, 82, 48, 90, 67, 97,  9, 77, 79])}
+[0 1 2 3 4 5 6 7 9]
+acc 0.6000; recall 0.2000; fpr 0.0000; fnr 0.8000;
+{'participating_clients': array([77,  7, 20, 26, 73,  6, 61, 27, 12, 90])}
+[1 2 5 6 7 8]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([58, 95, 38,  6, 41, 53, 76, 86, 80, 42])}
+[0 2 3 4 5 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([74, 65,  2, 50, 14, 71, 76, 69, 51, 78])}
+[1 3 4 5 7 8]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([27, 82, 20, 86,  4, 70, 46, 55,  9, 61])}
+[0 2 4 5 6 7 8 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'communication_round': 100, 'epochs': 100}
+{'lr': 0.001}
+{'server_val_test_accuracy': 0.3816}
+{'server_att_accuracy_a_0.1': 0.10111111111111111}
+{'epoch_time': 8.82532866001129}
+Saved results to  results/264/logfilesxp_2817354.npz
+Remaining Time (approx.): 00:58:54 [20.00%]
+{'participating_clients': array([19, 52, 42, 47, 94, 35, 75, 23, 18, 45])}
+[0 1 3 7 8 9]
+acc 0.8000; recall 1.0000; fpr 0.2500; fnr 0.0000;
+{'participating_clients': array([19, 34, 96, 36, 11,  0, 90, 66, 20, 50])}
+[0 3 4 7 8 9]
+acc 0.8000; recall 1.0000; fpr 0.2500; fnr 0.0000;
+{'participating_clients': array([ 6, 42, 14, 59, 83, 21, 12, 70, 32, 65])}
+[0 2 3 5 7 8]
+acc 0.7000; recall 1.0000; fpr 0.3333; fnr 0.0000;
+{'participating_clients': array([51, 24, 39, 20, 74, 40, 17, 19, 82, 97])}
+[1 2 3 5 6 7]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([62, 56, 97,  0, 23, 43, 12, 89, 40,  7])}
+[0 1 4 5 8 9]
+acc 0.8000; recall 1.0000; fpr 0.2500; fnr 0.0000;
+{'participating_clients': array([19, 29, 84, 67, 31,  7, 15, 44, 93, 16])}
+[3 4 5 6 7 9]
+acc 0.8000; recall 1.0000; fpr 0.2500; fnr 0.0000;
+{'participating_clients': array([84, 89,  5, 72, 83, 18, 70, 90, 95,  2])}
+[1 2 5 6 7 9]
+acc 0.8000; recall 0.6667; fpr 0.0000; fnr 0.3333;
+{'participating_clients': array([54,  4, 86, 62, 72, 78, 76, 81, 20, 19])}
+[0 1 3 6 8 9]
+acc 0.9000; recall 0.8000; fpr 0.0000; fnr 0.2000;
+{'participating_clients': array([85, 25,  3, 98, 52, 72, 17, 34, 40, 96])}
+[1 2 4 6 7 8]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([85, 62, 43, 67, 64, 93, 18, 69, 32, 96])}
+[2 3 4 6 7 8]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([37,  9, 67, 33, 38, 99, 90, 45, 89, 74])}
+[0 1 2 3 4 7]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([98, 44, 49, 93,  1, 17, 89, 54, 85,  7])}
+[1 2 4 5 7 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([48, 66, 89, 97, 50, 51, 15, 24, 80, 74])}
+[0 1 4 5 6 7]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([50, 92, 66, 60, 53, 67, 49, 42, 64, 68])}
+[0 4 5 6 7 8 9]
+acc 0.8000; recall 1.0000; fpr 0.2222; fnr 0.0000;
+{'participating_clients': array([90, 63, 48, 67, 38, 73,  5, 93, 32, 64])}
+[1 2 3 4 6 8 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([11,  1, 13,  7, 39, 29, 50, 93, 32, 81])}
+[0 2 3 4 6 8]
+acc 0.8000; recall 1.0000; fpr 0.2500; fnr 0.0000;
+{'participating_clients': array([86, 16, 60, 84, 36, 49, 15, 26, 13, 87])}
+[1 2 4 6 7 8]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([91, 69, 63,  2, 88, 44, 97, 30, 52, 13])}
+[1 2 3 5 7 8 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([75, 33, 22,  3, 51, 70, 55, 44, 80, 82])}
+[1 2 3 5 6 7]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([79, 56, 41, 95, 27, 37, 80,  4, 55, 31])}
+[1 2 5 7 8 9]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([ 1, 98, 39, 86, 69, 93, 36, 29, 62, 22])}
+[0 2 4 7 8 9]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([41, 61, 42, 56, 89, 93, 65, 66, 33, 75])}
+[0 1 2 3 7 8]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([38, 40, 60, 30, 53, 47, 20,  4,  3, 43])}
+run_agrs.py:51: RuntimeWarning: invalid value encountered in long_scalars
+  recall = np.sum(label_pred[real_label==1]==1)/nobyz
+run_agrs.py:53: RuntimeWarning: invalid value encountered in long_scalars
+  fnr = np.sum(label_pred[real_label==1]==0)/nobyz
+[0 1 2 4 5 7 8]
+acc 0.7000; recall nan; fpr 0.3000; fnr nan;
+{'participating_clients': array([44, 13, 39, 51, 71, 90, 54, 64, 91, 28])}
+[0 1 2 3 4 6 7 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([47, 43, 81, 62, 82, 23, 95,  8, 63, 99])}
+[0 1 3 5 7 8]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([97, 91, 69, 77, 47, 24, 28, 17,  2, 18])}
+[2 4 5 6 8 9]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([95,  5,  2, 57, 28, 94, 62, 31, 96, 37])}
+[1 2 3 4 6 7]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([79, 12, 46, 68, 92, 78, 67, 64, 21, 18])}
+[2 3 6 7 8 9]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([38, 47,  0,  6, 63, 14, 49, 55, 84, 39])}
+[0 1 3 4 5 6 7 9]
+acc 0.9000; recall 1.0000; fpr 0.1111; fnr 0.0000;
+{'participating_clients': array([97, 77, 91, 37, 92, 73, 23, 87, 75, 64])}
+[2 3 5 6 8 9]
+acc 0.7000; recall 0.5714; fpr 0.0000; fnr 0.4286;
+{'participating_clients': array([ 9, 93, 96, 94, 59, 47, 89, 62, 43, 39])}
+[0 4 5 7 8 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([51, 79, 82, 16,  7, 27, 26, 66, 69, 39])}
+[0 3 4 5 6 7 8 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([70, 95, 29, 50, 21, 56, 19, 80, 47, 57])}
+[2 3 4 5 6 8 9]
+acc 0.9000; recall 1.0000; fpr 0.1250; fnr 0.0000;
+{'participating_clients': array([97, 10, 83, 25, 59, 48, 46, 55, 58, 27])}
+[3 4 5 6 7 8]
+acc 0.8000; recall 1.0000; fpr 0.2500; fnr 0.0000;
+{'participating_clients': array([50, 22, 93, 81, 68, 85, 92, 56, 59, 19])}
+[0 1 4 7 8 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([27, 99, 94, 64, 63, 28, 78, 50, 73, 84])}
+[0 1 3 4 5 7]
+acc 0.9000; recall 0.8000; fpr 0.0000; fnr 0.2000;
+{'participating_clients': array([75, 61, 37, 70, 35, 34, 47, 95, 26, 63])}
+[1 2 4 5 6 8 9]
+acc 0.9000; recall 1.0000; fpr 0.1250; fnr 0.0000;
+{'participating_clients': array([13, 33, 37, 42, 19, 18, 93, 26,  8,  2])}
+[0 2 3 4 5 8 9]
+acc 0.8000; recall 1.0000; fpr 0.2222; fnr 0.0000;
+{'participating_clients': array([38,  8, 49, 99, 30, 14, 41, 29, 76, 39])}
+[0 1 2 5 6 7]
+acc 0.8000; recall 1.0000; fpr 0.2500; fnr 0.0000;
+{'participating_clients': array([ 0, 94, 84, 43, 41, 47, 97, 81, 61, 22])}
+[0 3 4 5 8 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([52, 85, 13, 68, 64, 66, 20, 59, 82, 22])}
+[0 2 3 4 6 9]
+acc 0.8000; recall 1.0000; fpr 0.2500; fnr 0.0000;
+{'participating_clients': array([ 4, 99,  9,  2, 48, 68, 25, 27, 78, 18])}
+[0 2 4 5 6 7 9]
+acc 0.9000; recall 1.0000; fpr 0.1250; fnr 0.0000;
+{'participating_clients': array([19, 98, 23,  5,  9,  7, 13, 83, 42,  8])}
+[2 3 5 6 8 9]
+acc 0.8000; recall 1.0000; fpr 0.2500; fnr 0.0000;
+{'participating_clients': array([86, 49,  5, 32, 14, 12, 31, 10, 45, 82])}
+[1 2 3 4 6 8]
+acc 0.8000; recall 1.0000; fpr 0.2500; fnr 0.0000;
+{'participating_clients': array([82, 90, 47, 57, 80, 31, 50, 73,  4, 85])}
+[1 2 3 4 5 6 8]
+acc 0.8000; recall 0.6000; fpr 0.0000; fnr 0.4000;
+{'participating_clients': array([42, 62, 80, 26, 35, 50, 46, 82, 24, 11])}
+[1 3 5 6 8 9]
+acc 0.8000; recall 1.0000; fpr 0.2500; fnr 0.0000;
+{'participating_clients': array([71, 74,  3, 80, 79, 83, 12, 24, 22,  6])}
+[0 2 6 7 8 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([42, 41, 29, 28, 26, 25, 88, 79, 39, 58])}
+[0 1 2 3 5 8 9]
+acc 0.9000; recall 1.0000; fpr 0.1250; fnr 0.0000;
+{'participating_clients': array([48,  2, 79, 10, 23, 86, 87, 88, 43, 99])}
+[0 1 3 4 5 8]
+acc 0.9000; recall 0.8000; fpr 0.0000; fnr 0.2000;
+{'participating_clients': array([47, 67, 32, 19, 77, 33, 23, 22,  1, 60])}
+[0 2 3 6 7 8]
+acc 0.7000; recall 1.0000; fpr 0.3333; fnr 0.0000;
+{'communication_round': 150, 'epochs': 150}
+{'lr': 0.001}
+{'server_val_test_accuracy': 0.4008}
+{'server_att_accuracy_a_0.1': 0.08766666666666667}
+{'epoch_time': 8.93916368484497}
+Saved results to  results/264/logfilesxp_2817354.npz
+Remaining Time (approx.): 00:52:11 [30.00%]
+{'participating_clients': array([37,  2,  7, 97, 96, 53, 44, 27, 87, 93])}
+[0 1 2 5 6 7]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([13, 42, 75, 19,  8, 57, 74, 15,  3, 39])}
+[0 1 4 5 7 8 9]
+acc 0.9000; recall 1.0000; fpr 0.1250; fnr 0.0000;
+{'participating_clients': array([60, 95, 31, 25, 94, 81, 70, 87, 82, 43])}
+[0 1 2 3 4 6 7 8 9]
+acc 0.6000; recall 0.2000; fpr 0.0000; fnr 0.8000;
+{'participating_clients': array([25, 23, 61, 10, 92, 41, 34, 32, 62, 36])}
+[0 1 2 5 6 8 9]
+acc 0.8000; recall 1.0000; fpr 0.2222; fnr 0.0000;
+{'participating_clients': array([97, 72, 19, 23, 13, 85, 47, 64,  8, 29])}
+[2 3 4 7 8 9]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([60, 39,  7, 17, 32, 86, 51, 45, 41,  6])}
+[0 1 2 3 7 8 9]
+acc 0.8000; recall 1.0000; fpr 0.2222; fnr 0.0000;
+{'participating_clients': array([75, 62, 21, 88, 36, 98, 43, 39, 66, 18])}
+[1 4 6 7 8 9]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([52, 98, 74, 28, 26, 14, 94, 58,  8, 77])}
+[0 3 4 5 7 8]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([84, 80, 46, 82, 93, 75, 56, 41, 17,  7])}
+[2 5 6 7 8 9]
+acc 0.9000; recall 0.8000; fpr 0.0000; fnr 0.2000;
+{'participating_clients': array([93, 34, 55, 97, 16, 86, 50, 14, 65, 28])}
+[2 4 6 7 8 9]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([88, 94, 14, 41, 68, 72, 36, 98,  7, 63])}
+[2 3 4 6 8 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([84, 41, 70, 14, 85, 51, 22, 34, 90, 36])}
+[1 2 3 5 6 9]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([80, 43, 76, 44, 36, 32, 33, 22, 26, 84])}
+[1 3 4 5 6 7]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([24, 75,  0, 79, 64, 22, 61, 77, 31,  9])}
+[0 2 4 5 6 8]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([86, 68, 54, 52, 12,  4, 63, 74, 33, 37])}
+[1 2 3 4 5 6 8 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([98, 20, 27, 71, 31, 91, 63, 95, 67,  1])}
+[1 2 3 4 8 9]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([51, 27, 68, 21, 39, 97, 87,  9, 76, 82])}
+[0 1 2 3 4 7]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([22,  2, 38, 28, 68, 47,  4, 31, 41, 98])}
+[0 1 2 3 5 6 7 8]
+acc 0.9000; recall 1.0000; fpr 0.1111; fnr 0.0000;
+{'participating_clients': array([49, 96, 99, 79, 98, 85, 56, 84, 93, 13])}
+[0 1 3 6 8 9]
+acc 0.7000; recall 0.5714; fpr 0.0000; fnr 0.4286;
+{'participating_clients': array([41, 42, 30, 85, 23, 65, 47, 78, 56, 60])}
+[0 2 4 5 6 8]
+acc 0.8000; recall 1.0000; fpr 0.2500; fnr 0.0000;
+{'participating_clients': array([ 7, 42, 94, 41, 59, 77, 39,  9, 74, 37])}
+[0 1 3 4 6 9]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([93, 95, 54, 33, 17, 86, 56,  6, 51, 74])}
+[2 3 4 6 7 8]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([ 8, 21, 28, 93, 45, 32, 51, 25,  2, 97])}
+[0 1 2 5 7 8]
+acc 0.8000; recall 1.0000; fpr 0.2500; fnr 0.0000;
+{'participating_clients': array([11, 82, 37, 55, 65, 80, 40, 29, 89, 91])}
+[0 2 3 4 6 7]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([65, 33, 47, 68, 36, 82,  6, 55, 83, 89])}
+[0 1 2 3 4 6 7]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([63, 48,  1, 37, 61, 67, 39, 44, 73, 80])}
+[0 1 4 5 6 7]
+acc 0.8000; recall 1.0000; fpr 0.2500; fnr 0.0000;
+{'participating_clients': array([46, 20, 94, 75, 31, 41, 49, 83, 47, 53])}
+[0 1 5 6 8 9]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([54, 76, 96, 31, 92, 38, 89, 67,  2, 36])}
+[0 3 5 7 8 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([34, 26, 54, 74, 42, 50, 24,  9, 60, 72])}
+[0 1 2 4 5 6 7 8]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([74,  9, 52, 84, 70, 16, 31, 49,  0, 81])}
+[2 4 5 6 7 8]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([67, 12, 95, 76, 49, 94,  4, 92, 68, 85])}
+[0 1 3 4 6 8]
+acc 0.9000; recall 0.8000; fpr 0.0000; fnr 0.2000;
+{'participating_clients': array([56, 95, 35, 69, 11, 51, 64, 57, 80, 36])}
+[0 2 4 6 7 9]
+acc 0.8000; recall 1.0000; fpr 0.2500; fnr 0.0000;
+{'participating_clients': array([79, 61, 23, 62,  7, 65, 71, 39, 51, 29])}
+[1 2 3 4 5 6 7 8 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([39, 94, 76, 11, 41, 23,  4, 42,  1, 55])}
+[0 3 5 6 8 9]
+acc 0.8000; recall 1.0000; fpr 0.2500; fnr 0.0000;
+{'participating_clients': array([59, 64, 44, 54, 87, 62, 22, 52, 89, 15])}
+[0 1 2 3 5 6 7 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([10,  7, 67, 59,  2, 18, 85, 72, 27, 62])}
+[1 2 3 4 5 9]
+acc 0.8000; recall 1.0000; fpr 0.2500; fnr 0.0000;
+{'participating_clients': array([59, 67, 66, 52, 70, 84, 96, 58, 42, 55])}
+[0 1 2 4 7 8 9]
+acc 0.9000; recall 1.0000; fpr 0.1250; fnr 0.0000;
+{'participating_clients': array([50, 27, 31, 94, 99, 96, 91, 83, 26, 41])}
+[0 1 2 5 6 8 9]
+acc 0.8000; recall 0.6000; fpr 0.0000; fnr 0.4000;
+{'participating_clients': array([18, 90, 91, 33, 55, 97, 73, 37, 47,  9])}
+[0 3 4 7 8 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([18, 99, 70, 57, 28, 76, 19, 90, 39, 45])}
+[0 2 3 4 8 9]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([77, 21, 81, 38, 69, 72,  9, 23, 67, 80])}
+[1 3 4 6 7 8]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([11, 78, 54, 33, 51, 90,  3, 91, 23,  4])}
+[0 2 3 6 8 9]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([48, 29, 12, 36, 67, 85, 27, 64, 70, 59])}
+[0 1 3 4 7 8]
+acc 0.7000; recall 1.0000; fpr 0.3333; fnr 0.0000;
+{'participating_clients': array([33, 63, 62, 12, 29,  6, 75,  3,  4, 97])}
+[0 1 2 4 7 8]
+acc 0.8000; recall 1.0000; fpr 0.2500; fnr 0.0000;
+{'participating_clients': array([98, 39, 47, 34, 54, 63, 62, 38, 99, 36])}
+[1 2 3 4 5 6 7]
+acc 0.9000; recall 1.0000; fpr 0.1250; fnr 0.0000;
+{'participating_clients': array([46, 60, 76, 96, 89, 43, 19, 10, 83, 85])}
+[0 1 2 4 5 6 7]
+acc 0.8000; recall 0.6000; fpr 0.0000; fnr 0.4000;
+{'participating_clients': array([56, 92, 11, 64, 65, 60, 44, 96,  4, 88])}
+[0 2 3 4 5 6 8]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([77, 37, 70, 94, 64, 85, 90, 33, 78,  1])}
+[1 2 4 6 7 9]
+acc 0.9000; recall 0.8000; fpr 0.0000; fnr 0.2000;
+{'participating_clients': array([41, 77, 48, 36, 20, 95, 43, 35, 87, 27])}
+[0 2 3 4 6 7 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([99,  8, 67, 77, 76, 90, 95, 65, 31, 46])}
+[1 2 4 5 7 8 9]
+acc 0.8000; recall 0.6000; fpr 0.0000; fnr 0.4000;
+{'communication_round': 200, 'epochs': 200}
+{'lr': 0.001}
+{'server_val_test_accuracy': 0.419}
+{'server_att_accuracy_a_0.1': 0.159}
+{'epoch_time': 9.343713561296463}
+Saved results to  results/264/logfilesxp_2817354.npz
+Remaining Time (approx.): 00:46:44 [40.00%]
+{'participating_clients': array([85,  8, 24, 81, 70,  9, 74, 38, 29, 35])}
+[1 2 4 5 7 9]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([95,  9, 85, 99, 44, 21, 22, 66,  1, 28])}
+[1 4 5 7 8 9]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([22, 53,  1, 48, 40, 74, 86, 51, 62,  8])}
+[0 1 2 3 4 7 8 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([11, 57, 43, 21, 30, 53, 25,  4, 20, 42])}
+[0 1 2 3 4 5 6 9]
+acc 0.8000; recall nan; fpr 0.2000; fnr nan;
+{'participating_clients': array([78, 23, 37, 35, 21,  5, 81, 17, 39,  2])}
+run_agrs.py:51: RuntimeWarning: invalid value encountered in long_scalars
+  recall = np.sum(label_pred[real_label==1]==1)/nobyz
+run_agrs.py:53: RuntimeWarning: invalid value encountered in long_scalars
+  fnr = np.sum(label_pred[real_label==1]==0)/nobyz
+[1 2 3 4 5 8 9]
+acc 0.9000; recall 1.0000; fpr 0.1250; fnr 0.0000;
+{'participating_clients': array([21, 77, 28, 11, 63, 84, 38,  3, 25, 17])}
+[0 2 3 6 7 8]
+acc 0.8000; recall 1.0000; fpr 0.2500; fnr 0.0000;
+{'participating_clients': array([81, 89, 18, 70, 92,  5, 11, 71,  4, 39])}
+[2 3 5 6 7 8 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([65, 27, 69, 66, 70, 64, 21, 12, 35, 37])}
+run_agrs.py:51: RuntimeWarning: invalid value encountered in long_scalars
+  recall = np.sum(label_pred[real_label==1]==1)/nobyz
+run_agrs.py:53: RuntimeWarning: invalid value encountered in long_scalars
+  fnr = np.sum(label_pred[real_label==1]==0)/nobyz
+[0 1 2 3 4 5 6 7 8 9]
+acc 1.0000; recall nan; fpr 0.0000; fnr nan;
+{'participating_clients': array([41,  2, 73, 82, 78, 35,  6, 95, 57, 93])}
+[0 1 5 6 8 9]
+acc 0.9000; recall 0.8000; fpr 0.0000; fnr 0.2000;
+{'participating_clients': array([89, 70, 75,  0, 78, 57, 91, 81, 96,  1])}
+[0 1 3 5 6 8 9]
+acc 0.7000; recall 0.5000; fpr 0.0000; fnr 0.5000;
+{'participating_clients': array([94, 43, 19, 46, 37, 39, 44, 70, 42, 79])}
+[1 2 3 4 5 6 7 8]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([28, 29, 89, 15,  5,  6, 55, 42, 91, 99])}
+[0 1 3 4 5 6 7]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([36, 81, 83,  0, 11, 16, 74, 84,  3, 92])}
+[0 3 4 5 8 9]
+acc 0.9000; recall 0.8000; fpr 0.0000; fnr 0.2000;
+{'participating_clients': array([ 0,  9, 80, 40, 21, 89, 92, 18, 57, 68])}
+[0 3 4 7 8 9]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([94, 20, 88, 47, 64, 27,  3, 57, 22, 50])}
+[1 3 5 6 7 9]
+acc 0.8000; recall 1.0000; fpr 0.2500; fnr 0.0000;
+{'participating_clients': array([79, 29, 98, 46, 86, 58, 18, 24,  0, 32])}
+[1 3 6 7 8 9]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([74, 56, 84, 68, 13, 16, 41, 11, 43, 15])}
+[1 3 4 5 7 8]
+acc 0.8000; recall 1.0000; fpr 0.2500; fnr 0.0000;
+{'participating_clients': array([61, 73, 41, 56, 82, 59, 72, 76, 51,  8])}
+[0 2 3 5 8 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([ 6,  2, 16, 91, 49, 63, 12, 45, 37, 74])}
+[0 1 4 6 7 8]
+acc 0.8000; recall 1.0000; fpr 0.2500; fnr 0.0000;
+{'participating_clients': array([57, 20, 36, 54, 86, 78, 45, 99, 46, 14])}
+[0 1 2 6 8 9]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([28, 75, 67, 13, 52, 29, 54, 44, 43, 62])}
+[0 2 3 4 5 7 8]
+acc 0.8000; recall 1.0000; fpr 0.2222; fnr 0.0000;
+{'participating_clients': array([90, 76, 16, 49, 48, 93, 80,  4, 64, 23])}
+[2 3 4 7 8 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([71,  3, 12, 94, 15, 30, 77, 54, 51,  8])}
+[0 1 2 4 5 8 9]
+acc 0.9000; recall 1.0000; fpr 0.1250; fnr 0.0000;
+{'participating_clients': array([96, 39, 25, 31, 74, 82, 90, 38, 26, 23])}
+[1 2 3 7 8 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([41, 46, 17, 80, 78, 20, 27, 54,  8, 93])}
+[0 1 2 5 7 8]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([43, 22, 51, 94, 45, 99, 85, 13, 77, 16])}
+[0 1 2 4 7 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([73, 10, 18, 57, 87, 47, 26, 35, 98, 91])}
+[1 2 3 5 6 7]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([49, 37, 55,  2, 99, 73, 10, 74, 72, 81])}
+[0 1 2 3 6 7]
+acc 0.9000; recall 0.8000; fpr 0.0000; fnr 0.2000;
+{'participating_clients': array([82,  3, 95, 13, 80, 71, 20, 33, 37, 56])}
+[1 3 5 6 7 8 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([77, 65, 15,  5, 97, 32, 43, 14, 82,  0])}
+[1 2 3 5 6 7 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([72, 35, 58,  7, 25, 80, 89, 62, 39, 38])}
+[1 2 3 4 7 8 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([11, 65, 66, 89, 32, 17,  5,  7, 87, 28])}
+[0 1 2 6 7 9]
+acc 0.8000; recall 1.0000; fpr 0.2500; fnr 0.0000;
+{'participating_clients': array([42, 52, 81, 83, 79, 89, 93, 69, 20,  4])}
+[0 1 4 5 7 8 9]
+acc 0.8000; recall 0.6000; fpr 0.0000; fnr 0.4000;
+{'participating_clients': array([69, 75, 25, 70, 29, 15, 58, 80, 47, 73])}
+[0 2 3 4 6 8]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([81, 99, 84, 31, 67, 43, 58, 32, 57,  4])}
+[3 4 5 6 7 8]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([ 7, 96, 49, 76, 47, 89, 80, 46,  0, 82])}
+[0 2 3 4 5 7 8]
+acc 0.8000; recall 0.6000; fpr 0.0000; fnr 0.4000;
+{'participating_clients': array([73, 78, 91, 52, 15, 60, 82, 30, 85, 51])}
+[0 2 3 4 5 7 8 9]
+acc 0.7000; recall 0.4000; fpr 0.0000; fnr 0.6000;
+{'participating_clients': array([56, 45, 17, 14, 42, 61, 30, 20, 10, 50])}
+run_agrs.py:51: RuntimeWarning: invalid value encountered in long_scalars
+  recall = np.sum(label_pred[real_label==1]==1)/nobyz
+run_agrs.py:53: RuntimeWarning: invalid value encountered in long_scalars
+  fnr = np.sum(label_pred[real_label==1]==0)/nobyz
+[0 1 3 5 6 9]
+acc 0.6000; recall nan; fpr 0.4000; fnr nan;
+{'participating_clients': array([69, 18, 70, 80, 50, 31, 71, 73, 46, 32])}
+[0 1 2 4 5 6 8]
+acc 0.9000; recall 1.0000; fpr 0.1250; fnr 0.0000;
+{'participating_clients': array([69, 33,  0, 14, 35, 34, 64, 84, 89, 17])}
+[0 1 3 4 6 9]
+acc 0.8000; recall 1.0000; fpr 0.2500; fnr 0.0000;
+{'participating_clients': array([46, 22, 92, 37, 62, 91, 94, 78, 75, 90])}
+[0 1 2 3 4 5 8 9]
+acc 0.6000; recall 0.3333; fpr 0.0000; fnr 0.6667;
+{'participating_clients': array([29, 42, 81,  6, 22, 20, 48,  3, 77, 13])}
+[0 1 3 4 5 6 7 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([10, 47, 46, 60,  6,  9,  3, 18, 87, 71])}
+[1 2 3 4 6 7]
+acc 0.7000; recall 1.0000; fpr 0.3333; fnr 0.0000;
+{'participating_clients': array([ 3, 37, 44, 57, 48, 65, 61, 34, 53, 64])}
+run_agrs.py:51: RuntimeWarning: invalid value encountered in long_scalars
+  recall = np.sum(label_pred[real_label==1]==1)/nobyz
+run_agrs.py:53: RuntimeWarning: invalid value encountered in long_scalars
+  fnr = np.sum(label_pred[real_label==1]==0)/nobyz
+[1 2 3 4 6 8 9]
+acc 0.7000; recall nan; fpr 0.3000; fnr nan;
+{'participating_clients': array([41, 65, 97, 48, 93, 68, 72, 60, 96, 34])}
+[0 1 3 5 7 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([12, 60, 11, 39, 89, 29, 18, 58, 30, 67])}
+[0 1 2 3 5 6 7 8 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([99, 79, 40, 24, 62, 77, 43, 21, 30, 13])}
+[2 3 6 7 8 9]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([56, 21, 59,  9, 30, 39,  1, 93, 47, 74])}
+[0 1 2 4 5 6 8]
+acc 0.9000; recall 1.0000; fpr 0.1250; fnr 0.0000;
+{'participating_clients': array([98, 87, 83, 72, 33, 60, 64,  5, 85, 73])}
+[0 3 4 5 6 7]
+acc 0.8000; recall 0.6667; fpr 0.0000; fnr 0.3333;
+{'participating_clients': array([42, 69,  4, 15, 25, 77, 49, 34, 46, 75])}
+[0 1 3 4 6 7]
+acc 0.8000; recall 1.0000; fpr 0.2500; fnr 0.0000;
+{'communication_round': 250, 'epochs': 250}
+{'lr': 0.001}
+{'server_val_test_accuracy': 0.4927}
+{'server_att_accuracy_a_0.1': 0.07}
+{'epoch_time': 9.307461249351501}
+Saved results to  results/264/logfilesxp_2817354.npz
+Remaining Time (approx.): 00:38:47 [50.00%]
+{'participating_clients': array([84,  9,  0, 73, 18, 58, 80, 24, 46, 23])}
+[2 4 5 7 8 9]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([84, 98,  9, 69, 11, 91, 63, 37, 60,  1])}
+[2 3 4 7 8 9]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([36, 76, 94, 81, 42, 38, 79, 43, 80,  9])}
+[0 1 4 5 6 7 9]
+acc 0.8000; recall 0.6000; fpr 0.0000; fnr 0.4000;
+{'participating_clients': array([60, 20, 91,  2, 35,  5, 68,  7, 54, 85])}
+[0 3 4 5 7 8]
+acc 0.8000; recall 1.0000; fpr 0.2500; fnr 0.0000;
+{'participating_clients': array([63, 14, 93, 45, 70, 44, 96, 89, 52, 32])}
+[0 1 4 5 8 9]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([ 1, 13, 74, 42, 81, 53, 77, 80, 83, 98])}
+[0 1 3 5 7 9]
+acc 0.8000; recall 0.6667; fpr 0.0000; fnr 0.3333;
+{'participating_clients': array([26, 67, 98, 88, 33, 82, 48,  5,  7, 53])}
+[1 4 6 7 8 9]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([10, 33, 24, 35, 72, 82, 88, 45, 47, 74])}
+[0 1 2 3 7 8]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([40, 61, 94, 67, 74, 99, 14, 73, 89, 97])}
+[0 1 2 3 5 6 9]
+acc 0.7000; recall 0.5000; fpr 0.0000; fnr 0.5000;
+{'participating_clients': array([35, 69,  2, 95, 30, 83, 81,  6, 99, 89])}
+[0 1 2 4 7 8]
+acc 0.9000; recall 0.8000; fpr 0.0000; fnr 0.2000;
+{'participating_clients': array([17, 77, 78, 49, 37, 54, 33, 97, 72, 59])}
+[0 3 4 5 6 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([45,  5, 75, 13,  4, 36, 69, 96, 64, 59])}
+[0 1 3 4 5 8 9]
+acc 0.9000; recall 1.0000; fpr 0.1250; fnr 0.0000;
+{'participating_clients': array([56, 34,  4, 58, 41, 16, 22, 35, 29, 64])}
+run_agrs.py:51: RuntimeWarning: invalid value encountered in long_scalars
+  recall = np.sum(label_pred[real_label==1]==1)/nobyz
+run_agrs.py:53: RuntimeWarning: invalid value encountered in long_scalars
+  fnr = np.sum(label_pred[real_label==1]==0)/nobyz
+[0 2 3 5 7 9]
+acc 0.6000; recall nan; fpr 0.4000; fnr nan;
+{'participating_clients': array([50, 75,  0, 22, 86, 15, 76, 42, 78, 13])}
+[0 2 3 5 7 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([14,  8, 31, 70,  6, 85, 78, 81, 40, 71])}
+[0 1 2 3 4 8 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([56, 29, 70, 71, 68, 94, 93,  5, 85, 64])}
+[0 1 2 3 4 7]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([56, 96, 27, 89, 79, 17, 59, 36, 47, 67])}
+[0 2 5 6 7 8 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([61, 10, 17,  5, 63, 40, 58, 67, 95, 46])}
+[0 2 3 4 6 9]
+acc 0.7000; recall 1.0000; fpr 0.3333; fnr 0.0000;
+{'participating_clients': array([37, 39, 60,  9, 58, 97, 63, 32, 45, 75])}
+[0 1 2 3 4 6 8]
+acc 0.9000; recall 1.0000; fpr 0.1250; fnr 0.0000;
+{'participating_clients': array([77, 12, 32,  5, 88, 68, 96, 90, 15, 23])}
+[1 2 3 5 8 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([31, 63,  7, 57, 80, 32, 43, 53,  8, 60])}
+[0 2 3 5 7 8 9]
+acc 0.8000; recall 1.0000; fpr 0.2222; fnr 0.0000;
+{'participating_clients': array([96, 26, 35, 16,  8,  4, 87, 43, 27, 36])}
+[1 2 4 5 7 9]
+acc 0.8000; recall 1.0000; fpr 0.2500; fnr 0.0000;
+{'participating_clients': array([92, 18,  6,  8, 25, 16, 52, 40, 72, 44])}
+[1 2 4 5 6 9]
+acc 0.8000; recall 1.0000; fpr 0.2500; fnr 0.0000;
+{'participating_clients': array([34, 92, 27,  7, 76, 33, 83, 29, 57, 56])}
+[0 3 5 7 8 9]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([21, 83,  2, 31, 37, 93, 78, 23, 88, 63])}
+[0 2 3 4 7 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([99,  4, 94, 20, 71, 92, 40, 35, 51, 79])}
+[1 3 4 6 7 8]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([43, 92, 67, 89, 59, 15, 72, 97,  8, 57])}
+[0 2 4 5 8 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([20, 16, 76,  7, 98, 49, 64, 55, 70, 51])}
+[0 1 3 6 7 8]
+acc 0.8000; recall 1.0000; fpr 0.2500; fnr 0.0000;
+{'participating_clients': array([15, 74, 69, 92, 52, 27, 19, 43, 37, 94])}
+[0 2 4 6 7 8]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([32, 67,  0, 82,  3, 43, 33, 35, 79, 27])}
+[1 2 5 6 7 9]
+acc 0.8000; recall 1.0000; fpr 0.2500; fnr 0.0000;
+{'participating_clients': array([30, 60,  0, 82, 31, 93, 74, 99,  7, 24])}
+[0 1 2 4 8 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([10, 33, 13,  0, 92, 17,  4, 75, 63, 45])}
+[1 2 5 6 8 9]
+acc 0.8000; recall 1.0000; fpr 0.2500; fnr 0.0000;
+{'participating_clients': array([63, 32, 44, 25,  7, 76, 66, 15, 73, 54])}
+[0 1 2 4 6 9]
+acc 0.8000; recall 1.0000; fpr 0.2500; fnr 0.0000;
+{'participating_clients': array([43, 65, 96, 54, 39, 88, 18, 28, 35, 95])}
+[0 1 3 6 7 8]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([88,  9, 53, 55, 84, 82, 85, 48, 83, 28])}
+[1 2 3 7 8 9]
+acc 0.9000; recall 0.8000; fpr 0.0000; fnr 0.2000;
+{'participating_clients': array([41, 51, 96,  2, 55, 18, 59, 58, 53, 77])}
+[0 1 3 5 7 8]
+acc 0.8000; recall 1.0000; fpr 0.2500; fnr 0.0000;
+{'participating_clients': array([31, 65, 99, 59, 80, 95, 28, 49, 57, 29])}
+[0 1 3 6 7 8 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([56, 32, 31, 96,  1, 24, 20,  0, 80, 64])}
+[0 1 2 4 5 7 9]
+acc 0.9000; recall 1.0000; fpr 0.1250; fnr 0.0000;
+{'participating_clients': array([12, 87, 27, 82, 77,  5, 22, 35, 31, 47])}
+[0 2 5 6 8 9]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([96, 49, 79, 74, 73, 19, 59,  1, 81,  7])}
+[0 1 2 4 5 6 7 9]
+acc 0.7000; recall 0.4000; fpr 0.0000; fnr 0.6000;
+{'participating_clients': array([99, 14, 33,  9, 58, 67,  2, 96, 59, 48])}
+[1 2 4 5 6 8 9]
+acc 0.9000; recall 1.0000; fpr 0.1250; fnr 0.0000;
+{'participating_clients': array([42, 30,  1, 70, 78, 36, 48, 85, 46,  9])}
+[1 3 5 6 8 9]
+acc 0.8000; recall 1.0000; fpr 0.2500; fnr 0.0000;
+{'participating_clients': array([65, 29, 63, 17, 14, 32, 33, 75, 83,  2])}
+[0 1 2 3 4 5 6 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([87, 35, 66, 37, 56,  9, 72,  6, 75, 48])}
+[1 2 3 4 5 9]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([86, 12, 87, 26, 16, 43, 99, 20, 10, 27])}
+[1 4 5 7 8 9]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([80, 69, 30, 44, 65, 18,  2, 33, 96, 32])}
+[1 2 3 4 5 6 7 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([14, 89, 24, 83, 79, 80, 20, 39,  5,  0])}
+[0 2 6 7 8 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([95, 56, 83, 45, 91, 33, 23, 63, 67, 92])}
+[1 3 5 6 7 8]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([37,  8, 74, 33, 42, 75, 47, 73, 58, 82])}
+[0 1 3 4 6 8]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([94, 53, 13, 92, 33, 58, 38, 41, 99, 54])}
+[1 2 4 5 6 9]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'communication_round': 300, 'epochs': 300}
+{'lr': 0.001}
+{'server_val_test_accuracy': 0.5284}
+{'server_att_accuracy_a_0.1': 0.017444444444444443}
+{'epoch_time': 9.386708761056264}
+Saved results to  results/264/logfilesxp_2817354.npz
+Remaining Time (approx.): 00:31:18 [60.00%]
+{'participating_clients': array([95, 52, 45, 97, 23, 50,  2, 46, 60,  8])}
+[1 2 4 5 6 7 8 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([98, 59, 65, 20, 71, 27, 28,  3, 92,  2])}
+[1 2 5 6 7 9]
+acc 0.8000; recall 1.0000; fpr 0.2500; fnr 0.0000;
+{'participating_clients': array([59, 42, 53, 92,  4, 17, 76, 44, 28, 40])}
+[0 1 2 4 5 7 8 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([53,  8, 35, 61, 44, 13, 71, 43,  6, 68])}
+run_agrs.py:51: RuntimeWarning: invalid value encountered in long_scalars
+  recall = np.sum(label_pred[real_label==1]==1)/nobyz
+run_agrs.py:53: RuntimeWarning: invalid value encountered in long_scalars
+  fnr = np.sum(label_pred[real_label==1]==0)/nobyz
+[0 1 2 3 4 5 7 8 9]
+acc 0.9000; recall nan; fpr 0.1000; fnr nan;
+{'participating_clients': array([76, 98,  4, 18, 28,  7, 31, 42, 15, 23])}
+[2 3 4 5 6 7 8 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([56, 31, 97, 48, 61, 33, 94,  8, 36, 52])}
+[0 1 3 7 8 9]
+acc 0.8000; recall 1.0000; fpr 0.2500; fnr 0.0000;
+{'participating_clients': array([11, 13, 90, 28,  3, 53, 64, 19, 32, 36])}
+[0 1 3 4 5 6 8 9]
+acc 0.9000; recall 1.0000; fpr 0.1111; fnr 0.0000;
+{'participating_clients': array([86, 94, 52, 85, 11, 55, 51, 48, 82, 37])}
+[2 4 5 6 7 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([84, 39, 92, 77, 62, 46,  2, 98, 63, 21])}
+[1 4 5 6 8 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([99,  2, 92, 96, 98, 74, 67, 48, 42,  5])}
+[1 2 3 4 6 7 8 9]
+acc 0.7000; recall 0.4000; fpr 0.0000; fnr 0.6000;
+{'participating_clients': array([ 7, 27, 62, 28,  3, 68, 66, 64,  1, 13])}
+[0 1 3 4 6 8]
+acc 0.6000; recall nan; fpr 0.4000; fnr nan;
+{'participating_clients': array([13, 80, 24, 90, 77, 41,  2, 52, 36, 46])}
+run_agrs.py:51: RuntimeWarning: invalid value encountered in long_scalars
+  recall = np.sum(label_pred[real_label==1]==1)/nobyz
+run_agrs.py:53: RuntimeWarning: invalid value encountered in long_scalars
+  fnr = np.sum(label_pred[real_label==1]==0)/nobyz
+[0 2 5 6 7 8]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([60, 98, 48, 72, 74, 38, 84, 30, 20, 58])}
+[0 2 5 7 8 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([64, 73, 17, 11, 43, 42,  6, 20, 24, 14])}
+[0 3 4 5 6 8]
+acc 0.7000; recall 1.0000; fpr 0.3333; fnr 0.0000;
+{'participating_clients': array([76, 72, 77, 99, 37, 26, 70, 73, 52, 36])}
+[0 4 5 6 8 9]
+acc 0.9000; recall 0.8000; fpr 0.0000; fnr 0.2000;
+{'participating_clients': array([53, 99, 41, 35, 34, 45,  8, 92, 26, 25])}
+[0 2 3 5 8 9]
+acc 0.8000; recall 1.0000; fpr 0.2500; fnr 0.0000;
+{'participating_clients': array([ 7, 50, 52, 69, 93, 39, 23, 20, 65, 35])}
+[0 1 3 5 6 7 9]
+acc 0.8000; recall 1.0000; fpr 0.2222; fnr 0.0000;
+{'participating_clients': array([94, 50, 12, 39,  5, 35, 17, 57,  8, 63])}
+[1 3 4 5 7 8]
+acc 0.7000; recall 1.0000; fpr 0.3333; fnr 0.0000;
+{'participating_clients': array([66,  6, 48, 52, 33, 74, 20, 44, 80, 64])}
+[0 1 2 3 4 6 7 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([22, 80, 69, 37, 49,  4, 95, 65, 71, 98])}
+[0 2 3 4 5 8]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([ 8, 82, 54, 65, 86, 23, 20, 71, 77, 33])}
+[0 3 5 6 7 9]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([47, 97, 94, 41, 63, 37, 61, 78, 34, 14])}
+[0 3 4 6 8 9]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([52, 65, 77, 71, 44, 75, 34, 36, 64, 40])}
+[0 1 4 7 8 9]
+acc 0.8000; recall 1.0000; fpr 0.2500; fnr 0.0000;
+{'participating_clients': array([92, 56, 19, 86,  2, 45, 13, 44, 37,  0])}
+[1 2 5 6 7 8]
+acc 0.8000; recall 1.0000; fpr 0.2500; fnr 0.0000;
+{'participating_clients': array([61, 28, 24, 39,  9, 68, 76, 42, 46, 40])}
+[0 2 3 5 7 9]
+acc 0.7000; recall 1.0000; fpr 0.3333; fnr 0.0000;
+{'participating_clients': array([12, 46,  9, 34, 84, 91, 74, 24, 47, 11])}
+[0 1 3 7 8 9]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([91,  7, 38, 41, 23, 47, 30, 57, 72,  3])}
+[1 2 4 5 6 7 9]
+acc 0.9000; recall 1.0000; fpr 0.1250; fnr 0.0000;
+{'participating_clients': array([40, 29, 11, 98, 97, 86, 19,  3, 99, 36])}
+[0 1 2 6 7 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([40, 84, 38, 54, 65, 88, 77, 85, 89, 93])}
+[0 2 3 4 8 9]
+acc 0.8000; recall 0.6667; fpr 0.0000; fnr 0.3333;
+{'participating_clients': array([30, 26, 95, 47, 86,  5, 79, 90, 65, 34])}
+[0 1 3 5 8 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([93, 79, 50, 22, 23, 42, 94, 14, 47, 72])}
+[2 3 4 5 7 8]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([97, 52, 15, 25, 85, 74,  7, 94, 90, 71])}
+[0 1 2 3 6 7 8 9]
+acc 0.7000; recall 0.4000; fpr 0.0000; fnr 0.6000;
+{'participating_clients': array([38, 82, 27, 18, 17, 53, 93, 62,  8, 16])}
+[0 2 3 4 5 7 8]
+acc 0.9000; recall 1.0000; fpr 0.1250; fnr 0.0000;
+{'participating_clients': array([73, 99, 18, 97, 93, 60, 33, 90, 24, 55])}
+[2 3 4 5 6 7 8 9]
+acc 0.7000; recall 0.4000; fpr 0.0000; fnr 0.6000;
+{'participating_clients': array([85, 39, 17, 57, 47, 34, 23, 16, 83, 66])}
+[1 3 4 5 6 7]
+acc 0.8000; recall 1.0000; fpr 0.2500; fnr 0.0000;
+{'participating_clients': array([90, 16, 30,  9, 86, 66, 88, 40,  3, 74])}
+[1 2 3 5 7 8]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([29, 88, 50,  8, 28, 98, 64, 30, 77, 70])}
+[0 2 3 4 6 7 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([74, 58,  8, 72, 89, 37, 28, 62, 45, 96])}
+[1 2 5 6 7 8]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([15, 87, 89, 98,  7, 71, 32, 68, 38, 72])}
+[0 4 5 6 7 8]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([ 5, 86,  4, 84, 37, 60, 28, 14, 56, 83])}
+[0 2 5 6 7 8]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([28, 67, 38, 42, 80, 17, 61, 46, 74, 41])}
+[0 1 2 3 5 6 7]
+acc 0.9000; recall 1.0000; fpr 0.1250; fnr 0.0000;
+{'participating_clients': array([18, 49, 43, 90, 62, 64, 27,  9, 93, 77])}
+[0 1 2 4 5 6]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([32,  1,  0, 89, 66,  3, 11, 29, 19, 95])}
+[1 2 4 5 6 7 8]
+acc 0.9000; recall 1.0000; fpr 0.1250; fnr 0.0000;
+{'participating_clients': array([84, 67, 49, 26,  5, 51, 63, 99, 23, 10])}
+[1 2 4 5 8 9]
+acc 0.8000; recall 1.0000; fpr 0.2500; fnr 0.0000;
+{'participating_clients': array([41, 67, 95, 36, 90,  2, 91, 64, 49, 55])}
+[0 1 3 5 7 8 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([70, 93, 20, 81, 46, 59, 24, 26, 60, 38])}
+[0 2 4 6 7 8]
+acc 0.8000; recall 1.0000; fpr 0.2500; fnr 0.0000;
+{'participating_clients': array([73, 48, 31,  7, 16, 30, 70, 59, 67, 88])}
+[1 2 3 4 5 6 8]
+acc 0.9000; recall 1.0000; fpr 0.1250; fnr 0.0000;
+{'participating_clients': array([17, 37, 56,  2,  7, 42, 30, 40, 10, 46])}
+run_agrs.py:51: RuntimeWarning: invalid value encountered in long_scalars
+  recall = np.sum(label_pred[real_label==1]==1)/nobyz
+run_agrs.py:53: RuntimeWarning: invalid value encountered in long_scalars
+  fnr = np.sum(label_pred[real_label==1]==0)/nobyz
+[0 2 3 4 7 9]
+acc 0.6000; recall nan; fpr 0.4000; fnr nan;
+{'participating_clients': array([72, 28, 74, 33, 57, 94, 23, 31, 73, 24])}
+[1 3 4 6 7 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([ 8, 59, 46, 39, 90, 81, 96,  6, 67, 47])}
+[0 1 2 3 7 8 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'communication_round': 350, 'epochs': 350}
+{'lr': 0.001}
+{'server_val_test_accuracy': 0.5407}
+{'server_att_accuracy_a_0.1': 0.02033333333333333}
+{'epoch_time': 9.422954480307443}
+Saved results to  results/264/logfilesxp_2817354.npz
+Remaining Time (approx.): 00:23:34 [70.00%]
+{'participating_clients': array([30, 73, 72, 22, 29, 85, 27,  9,  0, 41])}
+[0 3 4 6 8 9]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([28, 18, 91, 21, 88, 74, 32, 58, 15, 27])}
+[0 1 3 6 7 8 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([16, 35, 87, 92, 82, 88, 51, 30, 72, 95])}
+[0 1 5 6 7 8]
+acc 0.8000; recall 0.6667; fpr 0.0000; fnr 0.3333;
+{'participating_clients': array([71, 84, 42, 11, 80, 48, 47, 29, 69, 12])}
+[0 2 3 5 6 7 8 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([35, 33, 66, 19, 52, 15, 78,  8, 56, 34])}
+[1 2 3 4 5 7 8 9]
+acc 0.9000; recall 1.0000; fpr 0.1111; fnr 0.0000;
+{'participating_clients': array([89, 36, 50, 96, 35, 48, 22, 14,  0,  8])}
+[1 2 4 5 6 7]
+acc 0.8000; recall 1.0000; fpr 0.2500; fnr 0.0000;
+{'participating_clients': array([86, 67, 32, 22, 92, 15, 21, 97, 58, 87])}
+[1 2 3 5 6 8]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([46, 23, 79,  4, 22, 15, 50, 17, 27, 42])}
+[0 1 3 4 6 7 8 9]
+acc 0.9000; recall 1.0000; fpr 0.1111; fnr 0.0000;
+{'participating_clients': array([93, 90, 82, 29,  2, 77, 32,  7, 59, 34])}
+[3 4 6 7 8 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([88, 18, 10, 73, 60, 58, 50, 57,  1, 92])}
+[1 2 4 5 6 7 8]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([37, 56, 65, 23, 33, 85,  2, 64, 66, 73])}
+[0 1 2 3 4 6 7 8]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([57, 78, 73, 83, 15, 14, 40, 30, 64, 11])}
+[0 5 6 7 8 9]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([24, 29, 46,  0, 22, 59, 85, 68, 86, 78])}
+[0 1 2 3 4 7]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([33, 16,  2, 21, 51, 65, 75,  4, 22, 95])}
+[0 1 2 3 4 5 8]
+acc 0.9000; recall 1.0000; fpr 0.1250; fnr 0.0000;
+{'participating_clients': array([97, 37, 77, 46, 93, 58, 13, 65, 99, 89])}
+[0 1 3 4 5 6 7]
+acc 0.8000; recall 0.6000; fpr 0.0000; fnr 0.4000;
+{'participating_clients': array([48, 77, 44, 65, 14,  8, 80, 41, 26, 47])}
+[0 2 3 4 5 9]
+acc 0.8000; recall 1.0000; fpr 0.2500; fnr 0.0000;
+{'participating_clients': array([ 0, 16, 11,  4, 28, 73, 42, 22, 49, 54])}
+[0 1 2 4 6 7]
+acc 0.7000; recall 1.0000; fpr 0.3333; fnr 0.0000;
+{'participating_clients': array([52, 21, 25, 63, 12, 78, 82, 69, 94, 99])}
+[0 1 2 3 4 7]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([40, 16, 98, 95, 78, 39,  8, 83, 21, 65])}
+[0 1 5 6 8 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([15, 13, 47, 39, 53, 26, 72,  3, 32, 19])}
+[1 2 3 4 8 9]
+acc 0.7000; recall 1.0000; fpr 0.3333; fnr 0.0000;
+{'participating_clients': array([76, 35, 47, 54, 91, 38, 28,  9, 79, 17])}
+[1 2 3 6 7 9]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([15, 35,  3, 62, 32,  1,  7, 28, 85, 57])}
+[0 1 2 3 4 5 6 7 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([78, 77, 52, 61, 20, 94, 66, 19, 45, 24])}
+[2 3 4 7 8 9]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([16, 65, 48, 50, 99, 85, 33, 30, 35, 60])}
+[0 2 3 6 7 8]
+acc 0.8000; recall 1.0000; fpr 0.2500; fnr 0.0000;
+{'participating_clients': array([87, 99, 17, 35, 38, 90, 81, 75, 61, 54])}
+[0 2 3 4 5 7 8 9]
+acc 0.7000; recall 0.4000; fpr 0.0000; fnr 0.6000;
+{'participating_clients': array([60, 80, 94, 36, 93, 62, 49, 68, 76, 79])}
+[0 3 4 5 6 7 8 9]
+acc 0.7000; recall 0.4000; fpr 0.0000; fnr 0.6000;
+{'participating_clients': array([99, 33, 88, 66, 46, 96, 61, 82, 12, 19])}
+[1 3 4 6 8 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([86, 80, 99, 16,  2, 72, 73, 57, 49, 98])}
+[0 2 3 4 7 8]
+acc 0.8000; recall 0.6667; fpr 0.0000; fnr 0.3333;
+{'participating_clients': array([46,  3, 10, 82, 90, 58, 45, 25, 83,  0])}
+[1 2 5 6 7 9]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([11,  4, 52,  2, 39,  5, 29, 91, 94, 45])}
+[0 2 3 4 5 6 9]
+acc 0.9000; recall 1.0000; fpr 0.1250; fnr 0.0000;
+{'participating_clients': array([59, 41, 53,  0, 60, 83, 76, 61,  7, 88])}
+[0 1 2 3 7 8]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([ 9, 53, 86, 15, 72, 43, 70, 45, 24, 11])}
+[1 5 6 7 8 9]
+acc 0.8000; recall 1.0000; fpr 0.2500; fnr 0.0000;
+{'participating_clients': array([82, 62,  2,  3, 49,  1, 83, 30, 46, 66])}
+[1 2 3 4 5 7 8 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([63, 93, 10, 11, 61, 88, 58, 23, 85, 14])}
+[0 3 4 6 7 9]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([35, 17, 68, 57,  0, 33, 69,  4, 71, 27])}
+[0 1 2 3 4 7 9]
+acc 0.7000; recall nan; fpr 0.3000; fnr nan;
+{'participating_clients': array([21, 26, 86, 69, 16, 94, 24, 23, 61, 48])}
+run_agrs.py:51: RuntimeWarning: invalid value encountered in long_scalars
+  recall = np.sum(label_pred[real_label==1]==1)/nobyz
+run_agrs.py:53: RuntimeWarning: invalid value encountered in long_scalars
+  fnr = np.sum(label_pred[real_label==1]==0)/nobyz
+[0 4 6 7 8 9]
+acc 0.8000; recall 1.0000; fpr 0.2500; fnr 0.0000;
+{'participating_clients': array([26, 37, 87, 69,  9, 77, 58, 22, 12, 98])}
+[0 1 3 4 6 7 8]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([26, 22, 85, 86, 11, 81,  6, 69, 36, 72])}
+[0 1 4 6 7 8]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([28, 62, 54, 24, 99, 11, 20, 95, 41, 18])}
+[0 2 3 5 6 9]
+acc 0.8000; recall 1.0000; fpr 0.2500; fnr 0.0000;
+{'participating_clients': array([18, 47, 75, 70, 15, 48, 29, 25,  1, 91])}
+[0 1 3 5 6 7]
+acc 0.8000; recall 1.0000; fpr 0.2500; fnr 0.0000;
+{'participating_clients': array([36, 46, 21, 93, 24, 38, 32, 64, 88,  3])}
+[0 1 2 4 5 6 7 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([87, 55, 16, 91, 28, 81, 85, 38, 57,  3])}
+[1 2 4 7 8 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([27,  2, 37, 17, 45, 84, 64, 86, 83, 32])}
+[0 1 2 4 6 9]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([72, 65, 64, 34,  5, 24, 15, 40, 80, 12])}
+[1 2 3 4 5 6 7 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([29, 77, 91, 21, 85,  9, 20, 99, 64, 82])}
+[0 2 3 5 6 8]
+acc 0.9000; recall 0.8000; fpr 0.0000; fnr 0.2000;
+{'participating_clients': array([36, 55, 12, 35, 39, 33, 37, 66, 80, 19])}
+[0 1 3 4 5 6 7]
+acc 0.8000; recall 1.0000; fpr 0.2222; fnr 0.0000;
+{'participating_clients': array([71, 20,  2, 92, 41, 16, 89,  4, 60, 28])}
+[0 1 2 4 5 7 8 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([22, 47, 71, 68, 99, 18, 82, 98, 39, 15])}
+[0 1 2 3 5 8]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([95, 57, 98, 61, 94,  2, 53, 82, 52, 28])}
+[1 3 5 6 8 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([43, 63, 27, 22, 57,  0, 83, 41, 21, 88])}
+[0 2 3 4 5 7 8]
+acc 0.9000; recall 1.0000; fpr 0.1250; fnr 0.0000;
+{'communication_round': 400, 'epochs': 400}
+{'lr': 0.001}
+{'server_val_test_accuracy': 0.5326}
+{'server_att_accuracy_a_0.1': 0.12466666666666666}
+{'epoch_time': 9.443983502388}
+Saved results to  results/264/logfilesxp_2817354.npz
+Remaining Time (approx.): 00:15:44 [80.00%]
+{'participating_clients': array([63, 18, 15, 57, 22, 81, 49, 64, 26, 99])}
+[0 1 2 3 4 6 7]
+acc 0.9000; recall 1.0000; fpr 0.1250; fnr 0.0000;
+{'participating_clients': array([44,  1, 40, 99, 62, 22, 85, 26, 17,  0])}
+[0 2 5 7 8 9]
+acc 0.8000; recall 1.0000; fpr 0.2500; fnr 0.0000;
+{'participating_clients': array([53, 37, 69, 15, 66, 83, 54, 62, 41, 96])}
+[0 1 2 3 4 6 7 8]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([59, 61, 39, 71, 15, 11, 19, 30, 95, 62])}
+[1 2 3 5 6 7]
+acc 0.7000; recall 1.0000; fpr 0.3333; fnr 0.0000;
+{'participating_clients': array([60, 45, 51, 17, 40, 10, 73, 63, 48, 61])}
+[0 1 3 7 8 9]
+acc 0.7000; recall 1.0000; fpr 0.3333; fnr 0.0000;
+{'participating_clients': array([ 2, 40, 73, 28, 66, 92, 76, 61, 39, 54])}
+[0 1 3 4 7 9]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([93, 64, 73, 24,  2, 82, 50, 48, 10, 37])}
+[1 3 4 6 7 8]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([60, 53, 36, 11, 77,  7, 95, 42, 50, 97])}
+[1 2 3 5 7 8]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([60, 48, 85, 35, 41, 17, 34,  9,  2,  5])}
+[0 3 5 7 8 9]
+acc 0.7000; recall 1.0000; fpr 0.3333; fnr 0.0000;
+{'participating_clients': array([37, 66,  1, 53, 13, 86, 23, 57, 34, 60])}
+[0 1 2 6 8 9]
+acc 0.7000; recall 1.0000; fpr 0.3333; fnr 0.0000;
+{'participating_clients': array([89, 78, 98, 27, 90, 26, 21, 29, 53, 45])}
+[3 5 6 7 8 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([25, 51, 80, 53, 12,  1, 35, 13, 66, 70])}
+[0 1 3 4 5 6 7 8 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([ 5, 21, 52, 98, 83, 51, 88, 66, 91, 10])}
+[0 1 2 5 7 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([41, 62, 44, 92, 98, 75, 45, 22, 39,  4])}
+[0 1 2 6 7 8 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([97, 26, 79, 75, 82, 37, 24, 69, 58, 95])}
+[0 1 2 4 5 6 7 8]
+acc 0.7000; recall 0.4000; fpr 0.0000; fnr 0.6000;
+{'participating_clients': array([23, 40, 30, 95, 69, 64, 12, 54, 31, 46])}
+[0 1 2 5 7 8 9]
+acc 0.8000; recall 1.0000; fpr 0.2222; fnr 0.0000;
+{'participating_clients': array([ 8, 43, 97, 78, 57, 83, 52, 23, 49, 32])}
+[0 4 6 7 8 9]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([56, 64, 97, 16, 70, 82, 33, 44, 35, 11])}
+[0 1 3 4 6 7 8 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([39, 66, 95, 91, 42, 16, 27, 53, 80, 88])}
+[0 1 4 5 6 7]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([49, 32, 51, 99, 54, 19,  3, 39,  4, 25])}
+[0 1 2 4 6 7 8 9]
+acc 0.9000; recall 1.0000; fpr 0.1111; fnr 0.0000;
+{'participating_clients': array([ 2, 65, 36, 35, 74, 26, 62, 71,  6, 22])}
+[1 2 3 6 8 9]
+acc 0.7000; recall 1.0000; fpr 0.3333; fnr 0.0000;
+{'participating_clients': array([21,  9,  5, 79, 47,  2, 76, 78, 35, 44])}
+[0 2 4 5 8 9]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([99, 86, 93, 40, 39, 47, 73, 18,  7, 50])}
+[3 4 5 7 8 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([10, 23, 65, 70, 49, 13, 12, 87, 99,  4])}
+[0 1 2 3 4 5 6 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([39,  9, 43, 60, 27, 58, 71, 78,  5, 93])}
+[0 1 3 4 6 8]
+acc 0.8000; recall 1.0000; fpr 0.2500; fnr 0.0000;
+{'participating_clients': array([70, 20, 86,  1,  2, 31, 40, 79, 87, 78])}
+[0 1 3 4 5 6]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([31, 80, 67, 42, 29, 48, 90, 26, 25, 43])}
+[0 3 4 5 8 9]
+acc 0.8000; recall 1.0000; fpr 0.2500; fnr 0.0000;
+{'participating_clients': array([33,  7, 81, 87, 77, 68,  4, 47, 70,  1])}
+[0 1 5 7 8 9]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([43, 14, 48, 70, 49,  1, 63, 56, 66, 16])}
+run_agrs.py:51: RuntimeWarning: invalid value encountered in long_scalars
+  recall = np.sum(label_pred[real_label==1]==1)/nobyz
+run_agrs.py:53: RuntimeWarning: invalid value encountered in long_scalars
+  fnr = np.sum(label_pred[real_label==1]==0)/nobyz
+[1 2 3 6 7 8]
+acc 0.6000; recall nan; fpr 0.4000; fnr nan;
+{'participating_clients': array([ 2, 54, 31, 85, 63,  9, 21,  0, 14,  5])}
+[0 1 2 4 5 6 7 8 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([39, 30, 93,  0, 40, 53, 77,  9, 21, 52])}
+[0 1 4 5 8 9]
+acc 0.8000; recall 1.0000; fpr 0.2500; fnr 0.0000;
+{'participating_clients': array([47, 58, 51, 24, 67, 69,  0, 97, 74, 42])}
+[0 2 3 4 5 6]
+acc 0.8000; recall 1.0000; fpr 0.2500; fnr 0.0000;
+{'participating_clients': array([29, 80, 94, 57, 91, 35, 88,  9, 26, 13])}
+[0 3 5 7 8 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([92, 29, 19, 91, 88, 99, 32, 57, 72, 41])}
+[1 2 4 6 7 8 9]
+acc 0.8000; recall 0.6000; fpr 0.0000; fnr 0.4000;
+{'participating_clients': array([51, 14, 38, 63, 29, 72, 59, 68, 73, 53])}
+[0 1 3 4 7 9]
+acc 0.8000; recall 1.0000; fpr 0.2500; fnr 0.0000;
+{'participating_clients': array([53, 66, 43, 93, 35, 59, 38, 97, 88, 76])}
+[0 1 2 4 5 6]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([91, 66, 67, 86, 15, 32,  2, 77, 47, 68])}
+[1 2 5 6 8 9]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([44, 86, 34, 50, 99,  6, 47,  0, 65, 10])}
+[0 3 5 6 7 8 9]
+acc 0.9000; recall 1.0000; fpr 0.1250; fnr 0.0000;
+{'participating_clients': array([28, 33, 50, 62, 47, 82, 12, 29, 24, 61])}
+[0 2 4 6 7 8]
+acc 0.7000; recall 1.0000; fpr 0.3333; fnr 0.0000;
+{'participating_clients': array([43, 97, 44, 49, 52, 29,  4, 83, 21, 70])}
+[0 2 3 4 5 8 9]
+acc 0.9000; recall 1.0000; fpr 0.1250; fnr 0.0000;
+{'participating_clients': array([85, 97, 90, 87, 44, 27, 83, 55,  5,  2])}
+[1 2 3 4 5 7 8 9]
+acc 0.7000; recall 0.4000; fpr 0.0000; fnr 0.6000;
+{'participating_clients': array([95, 40, 96, 74, 89, 92, 55, 37, 98,  7])}
+[1 4 5 6 7 9]
+acc 0.8000; recall 0.6667; fpr 0.0000; fnr 0.3333;
+{'participating_clients': array([ 0, 41, 64, 26, 87, 66, 12, 34, 20,  8])}
+[0 2 5 6 7 9]
+acc 0.7000; recall 1.0000; fpr 0.3333; fnr 0.0000;
+{'participating_clients': array([62, 35, 85, 49, 47, 45, 69, 27, 59, 14])}
+[0 1 3 5 7 8]
+acc 0.7000; recall 1.0000; fpr 0.3333; fnr 0.0000;
+{'participating_clients': array([28, 79, 66, 60, 84, 54, 41,  9, 88, 73])}
+[0 2 3 5 6 7]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([87,  4,  1, 81, 89, 22, 59, 40, 88, 24])}
+[1 2 5 6 7 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([73, 65, 82, 76, 74, 81, 26,  8, 53, 62])}
+[1 3 6 7 8 9]
+acc 0.9000; recall 0.8000; fpr 0.0000; fnr 0.2000;
+{'participating_clients': array([67, 28,  7, 39, 43, 63, 29,  4, 42, 68])}
+run_agrs.py:51: RuntimeWarning: invalid value encountered in long_scalars
+  recall = np.sum(label_pred[real_label==1]==1)/nobyz
+run_agrs.py:53: RuntimeWarning: invalid value encountered in long_scalars
+  fnr = np.sum(label_pred[real_label==1]==0)/nobyz
+[0 1 2 3 4 7 8]
+acc 0.7000; recall nan; fpr 0.3000; fnr nan;
+{'participating_clients': array([13, 22,  9, 74, 15,  5, 77, 88, 68, 49])}
+[0 1 4 5 8 9]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([92,  4, 57, 79,  7, 51, 39, 27,  0, 29])}
+[1 2 4 5 7 8 9]
+acc 0.9000; recall 1.0000; fpr 0.1250; fnr 0.0000;
+{'communication_round': 450, 'epochs': 450}
+{'lr': 0.001}
+{'server_val_test_accuracy': 0.4947}
+{'server_att_accuracy_a_0.1': 0.36133333333333334}
+{'epoch_time': 9.518611839082507}
+Saved results to  results/264/logfilesxp_2817354.npz
+Remaining Time (approx.): 00:07:56 [90.00%]
+{'participating_clients': array([ 0, 78, 70, 93, 60, 19, 52, 71, 74, 46])}
+[2 4 5 6 7 9]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([85, 91, 77, 35, 78, 12, 27, 23, 48, 99])}
+[0 1 3 5 6 7 8]
+acc 0.8000; recall 0.6000; fpr 0.0000; fnr 0.4000;
+{'participating_clients': array([38, 55, 32, 40, 36, 27, 49, 15, 61,  9])}
+[0 1 3 4 5 6 7 8]
+acc 0.8000; recall nan; fpr 0.2000; fnr nan;
+{'participating_clients': array([19, 46, 56, 18, 33, 25, 59, 64, 94, 84])}
+run_agrs.py:51: RuntimeWarning: invalid value encountered in long_scalars
+  recall = np.sum(label_pred[real_label==1]==1)/nobyz
+run_agrs.py:53: RuntimeWarning: invalid value encountered in long_scalars
+  fnr = np.sum(label_pred[real_label==1]==0)/nobyz
+[1 2 3 4 5 6 7]
+acc 0.9000; recall 1.0000; fpr 0.1250; fnr 0.0000;
+{'participating_clients': array([48, 18, 88, 41, 56, 47, 85, 31, 75, 49])}
+[0 1 3 4 5 7]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([71, 14, 93, 54, 24, 31, 60, 33, 53, 25])}
+[0 1 3 4 5 6 7 8]
+acc 0.9000; recall 1.0000; fpr 0.1111; fnr 0.0000;
+{'participating_clients': array([40, 25, 77, 91,  9, 67, 72, 93, 52, 15])}
+[0 1 4 5 8 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([47, 88, 99, 19, 12,  2, 14, 43, 85, 67])}
+[0 3 5 6 7 9]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([85, 84, 83, 76, 42, 63,  4, 37, 79, 19])}
+[3 4 5 6 7 8 9]
+acc 0.8000; recall 0.6000; fpr 0.0000; fnr 0.4000;
+{'participating_clients': array([78, 90,  7, 27, 64,  8, 23, 43, 93, 42])}
+[2 4 5 6 7 9]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([68, 15, 96, 91, 79, 47, 31, 39, 19, 53])}
+[0 5 6 7 8 9]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([85, 35,  8, 24,  9,  7, 56, 10,  0, 64])}
+[1 2 3 5 6 9]
+acc 0.7000; recall 1.0000; fpr 0.3333; fnr 0.0000;
+{'participating_clients': array([78, 30, 86, 91,  0, 94, 37, 64, 92,  4])}
+[0 1 2 4 5 6 7 9]
+acc 0.7000; recall 0.4000; fpr 0.0000; fnr 0.6000;
+{'participating_clients': array([11, 17, 42, 73, 16, 22, 69, 82, 53, 78])}
+[0 1 2 4 5 6 8]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([50, 22, 79, 40, 77, 33, 61, 27, 10, 74])}
+[0 1 3 6 7 8]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([22, 56, 13, 64, 55, 95, 62, 75, 16,  4])}
+[0 1 2 3 4 8]
+acc 0.8000; recall 1.0000; fpr 0.2500; fnr 0.0000;
+{'participating_clients': array([ 1, 46, 28, 16, 92,  4, 26, 82, 89, 12])}
+[0 1 2 5 6 9]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([77, 88, 30, 70, 78, 87, 74, 91, 14, 85])}
+[0 2 3 6 7 8 9]
+acc 0.6000; recall 0.4286; fpr 0.0000; fnr 0.5714;
+{'participating_clients': array([51, 45, 87, 55, 16, 35, 27, 31, 58,  8])}
+[0 1 5 6 7 8 9]
+acc 0.8000; recall 1.0000; fpr 0.2222; fnr 0.0000;
+{'participating_clients': array([55, 18, 53, 98, 80, 52, 54, 84, 61, 19])}
+[0 1 2 5 6 8]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([81, 50, 71, 78, 73, 20, 58, 17, 68, 60])}
+[1 2 5 7 8 9]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([51, 62, 99, 34, 18, 79, 50, 82, 41, 31])}
+[0 1 3 4 6 8 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([41, 15, 34, 79, 54, 81,  8, 56, 78, 73])}
+[0 1 2 4 6 7]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([85, 98, 42, 12, 50, 22, 26, 10, 68, 35])}
+[2 4 5 6 8 9]
+acc 0.8000; recall 1.0000; fpr 0.2500; fnr 0.0000;
+{'participating_clients': array([17, 15, 31,  0, 89, 81, 20, 44, 55, 78])}
+[0 1 2 6 7 8]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([85, 70, 32, 17, 11, 40, 21, 87, 80, 16])}
+[1 2 4 5 6 9]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([52, 67, 58, 82, 62, 23, 99, 40, 57, 55])}
+[1 4 5 7 8 9]
+acc 0.8000; recall 1.0000; fpr 0.2500; fnr 0.0000;
+{'participating_clients': array([30, 90,  0, 57, 98, 81,  4, 16, 18, 10])}
+[0 2 3 6 7 8 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([33, 24, 56, 90, 15, 61, 16,  1, 55, 46])}
+[0 1 4 6 7 8]
+acc 0.7000; recall 1.0000; fpr 0.3333; fnr 0.0000;
+{'participating_clients': array([ 9, 68, 83, 88, 23, 97,  6, 19, 20,  7])}
+[1 4 6 7 8 9]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([57, 85, 16, 69,  9, 12, 26, 33, 25, 73])}
+[0 2 3 5 7 8]
+acc 0.8000; recall 1.0000; fpr 0.2500; fnr 0.0000;
+{'participating_clients': array([69,  1, 58,  2, 17, 23, 34, 93, 99, 89])}
+[0 1 2 3 4 5 6]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([ 5, 38, 14, 50, 81, 34,  3, 40, 29, 96])}
+[0 1 2 3 5 6 7]
+acc 0.9000; recall 1.0000; fpr 0.1250; fnr 0.0000;
+{'participating_clients': array([69, 95, 42, 15, 68, 26, 63, 19, 39, 29])}
+[0 2 3 4 5 6 7 8 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([76, 18, 99, 15, 40, 39, 33, 85, 74,  1])}
+[1 3 4 5 6 9]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([ 7, 26, 51, 54, 27, 57, 75, 33, 43, 20])}
+[0 1 3 5 7 8 9]
+acc 0.8000; recall 1.0000; fpr 0.2222; fnr 0.0000;
+{'participating_clients': array([44, 55, 13, 63, 19, 69,  7, 53,  4, 91])}
+[0 2 3 4 5 6 7 8]
+acc 0.9000; recall 1.0000; fpr 0.1111; fnr 0.0000;
+{'participating_clients': array([80, 65, 74, 37, 29, 22,  1, 91, 57, 90])}
+[1 3 4 5 6 8]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([77, 23, 61, 97,  7, 73, 93, 75, 76, 86])}
+[1 2 3 4 6 8 9]
+acc 0.6000; recall 0.4286; fpr 0.0000; fnr 0.5714;
+{'participating_clients': array([ 4, 45, 27, 24, 73, 19, 72, 78, 65,  8])}
+[0 1 2 3 5 8]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([96,  0, 58,  9, 46, 51, 23, 56,  8, 75])}
+[1 2 3 4 5 7]
+acc 0.8000; recall 1.0000; fpr 0.2500; fnr 0.0000;
+{'participating_clients': array([ 2, 78, 47, 22,  3, 60, 66, 17, 36, 89])}
+[0 2 4 5 6 7]
+acc 0.8000; recall 1.0000; fpr 0.2500; fnr 0.0000;
+{'participating_clients': array([35, 66, 50, 60, 74, 59, 10, 80, 75, 84])}
+[0 1 2 3 5 6]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([57, 12, 90, 32, 47, 82,  8, 71, 52, 81])}
+[0 1 3 4 6 7 8]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([ 3, 26, 14, 64, 54, 88, 66, 44, 39, 78])}
+[0 1 2 4 6 7 8]
+acc 0.9000; recall 1.0000; fpr 0.1250; fnr 0.0000;
+{'participating_clients': array([33, 89, 47, 14,  0, 40,  1, 99, 98, 45])}
+[0 2 3 4 5 9]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'participating_clients': array([47, 24, 61, 39, 41, 64, 97, 80, 29, 51])}
+[0 1 2 3 4 5 8]
+acc 0.9000; recall 1.0000; fpr 0.1250; fnr 0.0000;
+{'participating_clients': array([ 1, 85, 79, 47, 46, 32, 83, 66, 70, 90])}
+[0 3 4 5 7 8]
+acc 1.0000; recall 1.0000; fpr 0.0000; fnr 0.0000;
+{'participating_clients': array([30, 43, 10, 97, 21, 28, 29, 14, 33, 80])}
+[0 4 5 6 7 8]
+acc 0.8000; recall 1.0000; fpr 0.2500; fnr 0.0000;
+{'participating_clients': array([13, 24, 84, 66, 38, 70,  6, 65, 77, 86])}
+[1 3 4 5 6 7]
+acc 0.9000; recall 1.0000; fpr 0.1429; fnr 0.0000;
+{'communication_round': 500, 'epochs': 500}
+{'lr': 0.001}
+{'server_val_test_accuracy': 0.5696}
+{'server_att_accuracy_a_0.1': 0.09855555555555555}
+{'epoch_time': 9.481516998291015}
+Saved results to  results/264/logfilesxp_2817354.npz
+Remaining Time (approx.): 00:00:00 [100.00%]
