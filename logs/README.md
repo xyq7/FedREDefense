@@ -17,5 +17,6 @@ Each run ID matches a log directory. The CSV omits launch arguments, usernames a
 | Figure 5(f) · FLAME · 100% participation | [9gyz2ieh](https://forge.coreweave.com/wandb/yueqix/922_cifar10/runs/9gyz2ieh) | [output.log](9gyz2ieh/output.log) |
 | Table 8 · FLTrust · Min-Max | [3jouerpv](https://forge.coreweave.com/wandb/yueqix/929_fmnist0.280.111/runs/3jouerpv) | [output.log](3jouerpv/output.log) |
 | Table 8 · FLTrust · MPAF | [3j0xebhe](https://forge.coreweave.com/wandb/yueqix/929_fmnist0.280.111/runs/3j0xebhe) | [output.log](3j0xebhe/output.log) |
+| Table 2 and Figures 2(g)–5(g) · CIFAR-10 · FLAME · DBA | [7jhofu6b](https://forge.coreweave.com/wandb/yueqix/922_cifar10/runs/7jhofu6b) | [output.log](7jhofu6b/output.log#L8791-L8794) |
 
-The Fang log (`pqayixk7`) omits a local directory path in one warning. The CSV predates this addition and covers the other eight runs.
+The Fang log (`pqayixk7`) omits a local directory path in one warning. The CSV covers the original eight runs and excludes the later additions for Fang (`pqayixk7`) and DBA (`7jhofu6b`).

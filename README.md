@@ -19,7 +19,7 @@ Evaluate FedREDefense on three datasets:
 
 > bash ./scripts/FashionMNIST/ours.sh
 
-## Errata
+## Errata and Clarification
 
 During a post-publication review of our experimental records, we identified the following errors in the paper. After locating and verifying the original W&B records, we made the following corrections.
 
@@ -27,6 +27,7 @@ During a post-publication review of our experimental records, we identified the 
 - **Figure 5(f).** We located [the original W&B runs](https://forge.coreweave.com/wandb/yueqix/931_cifar100.280.110.1/runs/noegb1e1) for FLAME under the Scaling attack at 10%, 50%, and 100% client participation. The test accuracies were **56.96%, 57.23%, and 56.92%** instead of **59.97%, 56.77%, and 48.01%**, respectively. The published figure repeated the FLDetector values from Figure 4(f).
 - **Table 8.** For FLTrust on FashionMNIST, the [original Min-Max run](https://forge.coreweave.com/wandb/yueqix/929_fmnist0.280.111/runs/3jouerpv) yielded **66.91% ADACC instead of 87.03%** and **19.75% AFPR instead of 18.01%**. The published values came from the [MPAF run](https://forge.coreweave.com/wandb/yueqix/929_fmnist0.280.111/runs/3j0xebhe).
 - **Tables 5 and 6.** We verified that the model used **three convolutional layers** with 128 output channels each and **average pooling**, as implemented in the [released code](codes/models.py#L342-L415). Tables 5 and 6 incorrectly describe two convolutional layers with max pooling.
+- **Table 2 and Figures 2(g), 3(g), 4(g), and 5(g).** For FLAME against DBA on CIFAR-10 under the default settings, the ASR should read **0.16% instead of 0.15%**. The [original W&B run](https://forge.coreweave.com/wandb/yueqix/922_cifar10/runs/7jhofu6b/logs) recorded an ASR of 0.15555…% at [round 500](logs/7jhofu6b/output.log#L8791-L8794). We mistakenly truncated this value during data entry instead of rounding it to two decimal places.
 
 We apologize for these errors and any confusion they may have caused.
 
